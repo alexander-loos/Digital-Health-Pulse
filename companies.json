@@ -42,7 +42,8 @@
             "score": 5,
             "take": "Transcarent's merger with Accolade in April 2025 — a $621M deal — created one of the most integrated employer-health platforms in the market. The combined entity now serves 20M+ members across 1,700 employers and health plans. Their agentic AI \"WayFinding\" platform is a credible differentiator, deploying voice AI scheduling, symptom-checking, and longitudinal memory across clinical and benefits workflows. The key strategic test is whether they can unify two distinct tech stacks post-merger without eroding the product simplicity that drove growth. At a $2.2B valuation, the margin for execution risk is thin.",
             "added": "April 12, 2026",
-            "volume": 1
+            "volume": 1,
+            "short": "Transcarent sells employers one app that helps workers find the right doctor and figure out what care will cost, a service called care navigation. General Catalyst led a $126 million Series D in May 2024, bringing total funding to $905 million. Its AI system, WayFinding, books appointments and checks symptoms by voice. The big news came next, when Transcarent bought Accolade for $621 million in April 2025, and the combined company now covers more than 20 million members."
         },
         {
             "name": "Anterior",
@@ -58,7 +59,8 @@
             "score": 4,
             "take": "Anterior is one of the most interesting bets in payer AI right now. Their differentiation isn't the technology — it's the implementation model: clinicians embedded directly into customer workflows. The 99.24% clinical accuracy independently validated by KLAS Research is a meaningful proof point, and a reported 75% reduction in clinical review cycles at enterprise clients is the kind of ROI that wins multi-year payer contracts. The risk is scalability — an implementation-heavy model is structurally difficult to grow quickly. The central question is whether they can productize the \"Forward Deployed Clinician\" approach without losing what makes it work.",
             "added": "April 12, 2026",
-            "volume": 1
+            "volume": 1,
+            "short": "Anterior builds AI for health insurers that speeds up prior authorization, the step where your insurance makes your doctor ask permission before it pays for a treatment. NEA and Sequoia led a $40 million round in February 2026, bringing it to $64 million raised. The unusual part is that Anterior sends its own clinicians to work inside each customer, and KLAS Research independently rated its clinical accuracy at 99.24%. Whether that hands-on model can grow fast is the open question."
         },
         {
             "name": "Viz.ai",
@@ -74,7 +76,8 @@
             "score": 4,
             "take": "Viz.ai built one of the most clinically validated AI diagnostics platforms in the market, starting with FDA-cleared stroke detection and expanding into aortic disease, pulmonary embolism, subdural hematoma, and oncology. Deployed across 1,700+ hospitals globally, their moat is distribution depth and clinical evidence density — not just the algorithm. The 2025 profitability announcement signals healthy unit economics. The strategic risk is that GE HealthCare and Siemens Healthineers are actively bundling AI into scanner hardware; Viz.ai must stay ahead on breadth, evidence quality, and workflow integration to avoid commoditization from below.",
             "added": "April 12, 2026",
-            "volume": 1
+            "volume": 1,
+            "short": "Viz.ai started with AI that spots strokes on brain scans and alerts the right specialist within minutes, software that earned FDA clearance, the regulator's green light to sell a medical device. Tiger Global led a $100 million Series D in April 2022, for $252 million raised in total. The platform later spread to other emergencies and into more than 1,700 hospitals. Since then, Viz.ai announced it was profitable in 2025, though scanner makers like GE HealthCare now build similar AI into their machines."
         },
         {
             "name": "Clarify Health",
@@ -90,7 +93,8 @@
             "score": 3,
             "take": "Clarify's core value proposition — 300M+ patient journeys, 18B+ AI predictions, serving payers, providers, and life sciences — is compelling on paper and validated by a $1.4B unicorn valuation. Their \"Moneyball for healthcare\" framing is a clean strategic narrative that resonates across buyer types. The concern is freshness: their last disclosed funding round was April 2022, and there has been limited public momentum since. In a sector now flooded with analytics entrants, Clarify must accelerate market-facing output to defend its positioning. Worth tracking closely for any IPO filing or M&A activity.",
             "added": "April 12, 2026",
-            "volume": 1
+            "volume": 1,
+            "short": "Clarify Health sells analytics to insurers and hospitals, using data from more than 300 million patient journeys to predict which doctors and treatments deliver the best results for the money. Its pitch was Moneyball for healthcare. SoftBank Vision Fund 2 led a $150 million Series D in April 2022 at a $1.4 billion valuation, bringing total funding to $411 million. It hasn't announced a new round since, so I'm watching for an IPO filing or a sale."
         },
         {
             "name": "Ro",
@@ -106,7 +110,8 @@
             "score": 4,
             "take": "Ro is the clearest example of a D2C telehealth company that successfully repositioned around a macro tailwind. Their GLP-1 weight management business generated an estimated $370M in revenue in 2024, driven by partnerships with Eli Lilly for Zepbound and Novo Nordisk for Wegovy at $499/month. The strategic tension is real: as manufacturers standardize pricing and access across all telehealth channels, Ro's product moat narrows to brand, UX, and clinical depth. The long-term question is whether Ro can build sufficient B2B infrastructure — employer and payer relationships — before the D2C market matures.",
             "added": "April 12, 2026",
-            "volume": 1
+            "volume": 1,
+            "short": "Ro started as a direct-to-consumer telehealth company, meaning patients sign up online and see a doctor by video without going through an employer or insurer. General Catalyst led its $500 million Series D in March 2021, which pushed total funding past $1 billion. What happened next was GLP-1s, the weight loss drugs like Zepbound and Wegovy. Partnerships with Eli Lilly and Novo Nordisk turned weight care into Ro's biggest business, worth an estimated $370 million in revenue in 2024."
         },
         {
             "name": "Assort Health",
@@ -122,7 +127,8 @@
             "score": 84,
             "take": "Assort builds AI agents that pick up the phone at doctors' offices, handling scheduling and insurance checks so patients aren't stuck on hold listening to the same three bars of smooth jazz. It launched in late 2023 and is already valued at $1.2 billion after Menlo Ventures led a $120 million Series C, which is a later funding round that usually comes once a product is clearly selling. Its real edge is scale, since its agents have handled more than 190 million patient calls and every one of them makes the next call a little smarter. What I'm watching is the jump from specialty clinics to big health systems like John Muir Health, where sales take forever and plugging into Epic (the giant software system most hospitals run on) gets messy. If Assort wins there, it stops being a phone tool and becomes the front door to the whole hospital.",
             "added": "June 30, 2026",
-            "volume": 2
+            "volume": 2,
+            "short": "Assort Health builds AI agents that answer the phone at doctors' offices, booking appointments and checking insurance so patients aren't stuck on hold. Menlo Ventures led a $120 million Series C in June 2026, valuing the company at $1.2 billion less than three years after it launched. Its agents have already handled more than 190 million patient calls. The next test is big health systems, where deals move slowly and connecting to Epic, the software most hospitals run on, gets messy."
         },
         {
             "name": "Cadence",
@@ -138,7 +144,8 @@
             "score": 76,
             "take": "Cadence looks after older patients with conditions like high blood pressure and heart failure from their own homes, using connected blood pressure cuffs and a team of clinicians who step in when the numbers look off. Spark Capital led its $100 million Series C at a $1.23 billion valuation, and health systems like Duke Health and Memorial Hermann invested too, which tells you its own customers believe in it. The traction is real, with more than 100,000 patients across 20+ health systems and revenue that tripled in 2025. Here's my hesitation. Cadence mostly gets paid through remote patient monitoring billing, where insurers pay a monthly fee for every patient being tracked, and both a federal watchdog and UnitedHealthcare have started questioning that model. Its valuation has also barely moved since its 2021 round. Handing more of the clinicians' work to AI could fix the margins, though it could just as easily become the next thing regulators examine.",
             "added": "June 30, 2026",
-            "volume": 2
+            "volume": 2,
+            "short": "Cadence monitors older patients with high blood pressure or heart failure at home, using connected blood pressure cuffs and clinicians who step in when the readings look off. Spark Capital led a $100 million Series C in June 2026 at a $1.23 billion valuation, and health systems like Duke Health invested too. It now covers more than 100,000 patients across 20+ health systems. The risk sits in how it gets paid, since UnitedHealthcare and a federal watchdog have started questioning remote monitoring fees."
         },
         {
             "name": "Trase",
@@ -154,7 +161,8 @@
             "score": 68,
             "take": "Trase raised $107 million in a seed round, which is a bit like a high schooler getting drafted straight into the NBA, since seed rounds are usually a few million dollars to get a company off the ground. ARCH Venture Partners, one of the biggest names in biotech investing, led it. The product, Trase Origin, lets large organizations build AI agents that run inside their own secure systems, and at Duke Health's cardiology division those agents already sort roughly 5,000 faxes a month. The catch is focus. Trase also sells to defense customers like the US Navy, so it's betting one platform can serve two very different worlds. I like the infrastructure angle, and with a Series A of $125 million or more reportedly on the way, the company now has to show revenue that matches the size of that check.",
             "added": "June 30, 2026",
-            "volume": 2
+            "volume": 2,
+            "short": "Trase raised $107 million in a seed round, the first round of funding that's usually just a few million dollars, with ARCH Venture Partners leading in June 2026. Its product, Trase Origin, lets big organizations build AI agents that run inside their own secure systems. At Duke Health's cardiology division those agents sort about 5,000 faxes a month. Trase also sells to the US Navy, so it's betting one platform can serve both hospitals and the military."
         },
         {
             "name": "xCures",
@@ -170,7 +178,8 @@
             "score": 63,
             "take": "Medical records are scattered across hospitals and clinics that rarely talk to each other, and xCures is betting it can turn that pile into something a doctor can actually use in minutes. Its Clinical Clarity Engine gathers a patient's records and traces every fact back to where it came from, which matters a lot when one wrong detail could change a treatment decision. The company grew annual recurring revenue (the yearly value of its subscriptions) from about $3 million to $10 million in 2025, and Innovius Capital led a $46 million Series B at a $127 million valuation. That price looks modest next to the unicorns in this volume, which could make it the better bargain. Crowding is the risk, since Particle Health and Health Gorilla chase similar problems, so its oncology roots and careful source tracking have to keep it ahead.",
             "added": "June 30, 2026",
-            "volume": 2
+            "volume": 2,
+            "short": "xCures pulls a patient's scattered medical records into one place and traces every fact back to its source, so a doctor can trust it when making a treatment call. Innovius Capital led a $46 million Series B in June 2026 at a $127 million valuation. Annual recurring revenue, the yearly value of its subscriptions, grew from about $3 million to $10 million in 2025. Rivals like Particle Health chase a similar problem, which makes its cancer care roots matter."
         },
         {
             "name": "Xellar Biosystems",
@@ -186,7 +195,8 @@
             "score": 58,
             "take": "Most drugs that look great in animal testing still fail in people, and Xellar wants to shrink that gap with organ-on-chip technology, which grows tiny bits of human tissue on a chip about the size of a AA battery so drugs can be tested on something much closer to a real patient. It pairs those chips with lab robots and an AI model that learns from each experiment and suggests the next one. Xellar closed a $50 million Series A and A+ in June, and regulators are helping its case, since the FDA has started moving away from requiring animal tests for some drugs. What gives me pause is that the investors behind the round weren't named, and established players like Emulate and CN Bio already sell organ chips. Xellar is betting its AI loop will matter more than the hardware.",
             "added": "June 30, 2026",
-            "volume": 2
+            "volume": 2,
+            "short": "Xellar Biosystems grows tiny pieces of human tissue on chips so drugs can be tested on something closer to a real patient than a lab animal, an approach called organ-on-chip. Lab robots and an AI model run the experiments and suggest what to try next. It closed a $50 million Series A in June 2026, though the investors weren't named. The FDA moving away from required animal tests for some drugs helps its case, while Emulate already sells similar chips."
         },
         {
             "name": "Candid Health",
@@ -202,7 +212,8 @@
             "score": 82,
             "take": "Every doctor's visit kicks off a second, invisible job, which is getting the insurance company to actually pay for it. That process is called the revenue cycle, and it's slow enough that entire hospital departments exist just to fix and resubmit rejected claims. Candid Health automates that work, and its customers seem to like it a lot. Contracted revenue grew 190% in 2025, and net dollar retention hit 180%, meaning existing customers spent 1.8 times what they did a year earlier. That's why Sixth Street Growth led a $120 million Series D that tripled Candid's valuation in about 18 months, with its earlier backers coming back in too. The catch is crowding. Billing automation is one of the most heavily funded corners of health tech right now, and Waystar is already public, so Candid has to prove that \"autonomous\" still means something once every rival says it too.",
             "added": "July 31, 2026",
-            "volume": 3
+            "volume": 3,
+            "short": "Candid Health automates the revenue cycle, the slow back office work of getting insurance companies to actually pay for a doctor's visit. Sixth Street Growth led a $120 million Series D in July 2026 that tripled its valuation in about 18 months. Customers keep spending more, with net dollar retention of 180%, meaning existing clients paid 1.8 times what they did the year before. The catch is crowding, since billing automation is one of the most heavily funded corners of health tech."
         },
         {
             "name": "Chai Discovery",
@@ -218,7 +229,8 @@
             "score": 78,
             "take": "Chai builds AI models that predict how molecules will stick to each other, which is the core puzzle in designing a drug, especially antibodies (the Y-shaped proteins your immune system uses to grab onto threats). Founded in 2024, it has raised more than $600 million in about eleven months, and its $400 million Series C led by Index Ventures valued it at $3.8 billion, nearly triple its price in December. What makes that less wild than it sounds is that drugmakers are already paying to use the tools, with deals signed this year with Pfizer and Novartis plus a collaboration with Lilly. Still, none of those deals disclosed how much cash changed hands up front, and no Chai-designed molecule has been tested in a person yet. At this price investors are buying a platform before its first human proof point, so the next year is about turning strong lab results into a drug candidate a partner actually pushes forward.",
             "added": "July 31, 2026",
-            "volume": 3
+            "volume": 3,
+            "short": "Chai Discovery builds AI models that predict how molecules stick to each other, the core puzzle in designing drugs like antibodies. Index Ventures led a $400 million Series C in July 2026 at a $3.8 billion valuation, pushing total funding past $600 million for a company founded in 2024. Pfizer and Novartis have already signed deals to use its tools. No Chai-designed molecule has been tested in a person yet, so investors are paying for the platform before its first human proof."
         },
         {
             "name": "Function Health",
@@ -234,7 +246,8 @@
             "score": 74,
             "take": "Function sells a membership that runs more than 160 lab tests and adds imaging like full-body MRI, aimed at people who want to catch problems before they turn into a diagnosis. Members pay out of pocket with no insurance involved, and more than 500,000 have signed up since 2023. In July it took $450 million from General Catalyst's Customer Value Fund, which works more like a loan against future members than a normal equity round, since the money pays for marketing and gets repaid from what those new members bring in. I read that as a vote of confidence in Function's unit economics, which is how much each customer earns compared with what it cost to win them. The risk is that the whole structure depends on people renewing, and competition is heating up now that Neko Health has raised $700 million and plans to open in New York.",
             "added": "July 31, 2026",
-            "volume": 3
+            "volume": 3,
+            "short": "Function Health sells a membership that runs more than 160 lab tests, plus imaging like full-body MRI, for people who want to catch health problems early. Members pay out of pocket, and more than 500,000 have joined since 2023. In July 2026 it took $450 million from General Catalyst's Customer Value Fund, which works more like a loan paid back by future members than a normal funding round. Everything depends on people renewing, and Neko Health is now heading to New York."
         },
         {
             "name": "Pearl Health",
@@ -250,7 +263,8 @@
             "score": 72,
             "take": "Pearl works with primary care doctors in value-based care, a setup where Medicare pays them more for keeping patients healthy and out of the hospital instead of paying them per visit. The doctors take on financial risk, and Pearl gives them software and AI agents to spot which patients need attention and to handle the paperwork. It supports more than 10,000 providers caring for about 250,000 Medicare patients in more than 40 states, and it reports reaching profitability in 2025, which is rare for a company founded in 2020. Andreessen Horowitz led the $50 million equity half of a $110 million raise, with the other $60 million arriving as debt from Trinity Capital. Borrowing that much makes sense for a business with steady cash flow. My worry is policy, because Pearl's model rides on Medicare programs that regulators rewrite every few years, and one rule change can shrink the payouts its doctors count on.",
             "added": "July 31, 2026",
-            "volume": 3
+            "volume": 3,
+            "short": "Pearl Health helps primary care doctors in value-based care, where Medicare pays them more for keeping patients healthy instead of paying per visit. Its software and AI agents flag which patients need attention and handle the paperwork for more than 10,000 providers. Andreessen Horowitz led the equity half of a $110 million raise in July 2026, with the rest coming as debt. Pearl says it turned profitable in 2025, though its model depends on Medicare rules that change every few years."
         },
         {
             "name": "Bunkerhill Health",
@@ -266,7 +280,8 @@
             "score": 66,
             "take": "Most hospitals buy AI one tool at a time, a note-taker here and an imaging reader there, and end up with a drawer full of logins. Bunkerhill takes the opposite approach with Carebricks, a platform that lets a health system's own doctors and staff turn their ideas into AI agents that run inside the hospital. It's live at Cleveland Clinic and Intermountain Health, and the University of Texas Medical Branch alone runs more than 20 of its agents. Khosla Ventures led a $25 million Series B that brings total funding to $55 million, with Sequoia investing again. That's a small check next to the rest of this volume, but the customer list punches well above it. The real threat is Epic, the software most big hospitals already run on, which keeps adding its own AI features and would happily be the only platform a hospital ever needs.",
             "added": "July 31, 2026",
-            "volume": 3
+            "volume": 3,
+            "short": "Bunkerhill Health lets a hospital's own doctors and staff turn their ideas into AI agents through a platform called Carebricks, instead of buying one AI tool at a time. Khosla Ventures led a $25 million Series B in July 2026, bringing total funding to $55 million. The check is small, but the customers aren't, with Cleveland Clinic and Intermountain Health both live. Its biggest threat is Epic, which keeps adding its own AI features to the software hospitals already use."
         },
         {
             "name": "Forus",
@@ -282,7 +297,8 @@
             "score": 83,
             "take": "Between a doctor writing a prescription for an expensive drug and the patient actually starting it, there's a pile of paperwork that can stall treatment for weeks. Someone has to get prior authorization (the step where insurance makes your doctor ask permission before it agrees to pay) and then hunt down financial help and a pharmacy that will fill it. Forus, which used to be called Tandem, hands that job to AI agents. Bain Capital Ventures led a $150 million Series C at a $3 billion valuation, triple its last price, and every existing institutional investor put in more. That kind of insider vote is the strongest signal in this volume. The reach backs it up, since providers in all 50 states use it and more than a third of the country's providers in its first specialty have signed on. What's missing is any revenue number, so I'm watching whether the push into every other specialty holds up once the easy wins are gone.",
             "added": "November 30, 2026",
-            "volume": 4
+            "volume": 4,
+            "short": "Forus, formerly Tandem, uses AI agents to clear the paperwork between a doctor prescribing an expensive drug and the patient actually starting it. Much of that is prior authorization, where insurance makes the doctor ask permission before paying. Bain Capital Ventures led a $150 million Series C in September 2026 at a $3 billion valuation, triple its last price. Every existing institutional investor put in more money, and providers in all 50 states use it, though it hasn't shared revenue yet."
         },
         {
             "name": "Thyme Care",
@@ -298,7 +314,8 @@
             "score": 81,
             "take": "Getting cancer treatment in the US often means juggling a handful of specialists and a stack of insurance calls on your own. Thyme Care fills that gap for health plans and employers, giving patients a care team that tracks their treatment and catches problems before they turn into an ER visit. It runs on value-based care, meaning the company earns more when the total cost of care goes down instead of billing for more visits. Morgan Health, JPMorgan's health arm, led a Series E of more than $125 million at a valuation above $2 billion, with Humana and CVS Health Ventures joining. Growth is what stands out here. Thyme went from about 10,000 actively treated patients at the end of 2024 to 135,000 by August 2026, and executives say it's already profitable. Its claim of 5% to 10% savings comes from the company itself, though, so I'm watching whether plans renew when those contracts come up.",
             "added": "November 30, 2026",
-            "volume": 4
+            "volume": 4,
+            "short": "Thyme Care gives cancer patients a care team that tracks their treatment and catches problems before they become an ER visit, paid for by health plans and employers. It earns more when total costs go down, a model called value-based care. Morgan Health, JPMorgan's health arm, led a Series E of more than $125 million in September 2026 at a valuation above $2 billion. Patients in active treatment jumped from about 10,000 to 135,000 in under two years."
         },
         {
             "name": "Cityblock Health",
@@ -314,7 +331,8 @@
             "score": 75,
             "take": "Cityblock is an older name, so think of this as a check-in rather than a discovery. The Brooklyn company provides primary and behavioral health care for people on Medicaid, the government insurance for low-income Americans, plus those who qualify for both Medicaid and Medicare. It's a value-based care company, so it earns more when members stay healthy and out of the hospital. General Catalyst led a $116 million Series E that pushes total funding past $900 million, and Cityblock is buying Homeward Health in an all-stock deal to reach rural Medicare patients. Annualized revenue hit $2.2 billion, up 77% in a year, and it now works with 18 health plans compared with five in 2021. My worry is the price tag. Its 2021 round valued it around $5.7 billion and this one came with no new valuation, a silence that makes me think the number didn't go up. I'm watching whether Homeward adds margin or just adds members.",
             "added": "November 30, 2026",
-            "volume": 4
+            "volume": 4,
+            "short": "Cityblock Health provides primary and behavioral health care for people on Medicaid, the government insurance for low-income Americans, and gets paid more when members stay healthy. General Catalyst led a $116 million Series E in August 2026, pushing total funding past $900 million, and Cityblock is buying Homeward Health to reach rural Medicare patients. Annualized revenue hit $2.2 billion. Still, the round came with no new valuation after a $5.7 billion price in 2021, which makes me think it didn't go up."
         },
         {
             "name": "Vitalize",
@@ -330,7 +348,8 @@
             "score": 71,
             "take": "A lot of hospitals still build nurse schedules out of spreadsheets and group texts, then pay steep rates for agency nurses when the math falls apart. Vitalize, a Y Combinator company from San Francisco, swaps that for AI software that plugs into a hospital's medical record and payroll systems to plan shifts and predict how many patients are coming. Oak HC/FT led a $31 million Series A. That's a modest round, but the customer list reads like a much later company, with more than 15 health systems on multi-year contracts, including Northwestern Medicine and Allina Health. The best number comes from St. Luke's Health, which says it cut spending on premium labor, the expensive overtime and agency staff, by 54% in 12 weeks. Savings like that are easy to sell to a CFO. The catch is that hospitals already own scheduling tools, so I'm watching whether Vitalize can grow into patient flow before Epic or the big workforce vendors copy it.",
             "added": "November 30, 2026",
-            "volume": 4
+            "volume": 4,
+            "short": "Vitalize replaces the spreadsheets and group texts many hospitals still use to schedule nurses with AI that plans shifts and predicts how many patients are coming. Oak HC/FT led a $31 million Series A in October 2026. The customer list looks like a much older company's, with more than 15 health systems, including Northwestern Medicine, on multi-year contracts. St. Luke's Health says it cut spending on expensive overtime and agency nurses by 54% in 12 weeks."
         },
         {
             "name": "Midstream Health",
@@ -346,7 +365,8 @@
             "score": 66,
             "take": "Big hospital systems lose money in places nobody has time to look, like a supplier charging more than the contract says or an insurer paying less than it owes. Midstream Health sells AI that checks a hospital's contracts against what actually got paid, flags the gaps and can even file the claim to get the money back. Valtruis led a $20 million Series A, with a16z and CommonSpirit Ventures joining, which brings total funding to $29.2 million. It's the smallest check in this volume, and it made the cut because of who's using it. CommonSpirit Health was the first system on the platform, and Mount Sinai, Houston Methodist, Keck Medicine of USC and Fairview Health Services have followed. The CEO says Midstream is on pace for $100 million in client savings by the end of 2026, but that figure is the company's own target and nobody outside has checked it. I'm watching whether those savings hold up against the recovery audits that consulting firms already sell.",
             "added": "November 30, 2026",
-            "volume": 4
+            "volume": 4,
+            "short": "Midstream Health sells AI that checks a hospital's contracts against what actually got paid and goes after the money it finds missing. Valtruis led a $20 million Series A in October 2026, with a16z joining, for $29.2 million raised in total. It's a small round with a big customer list, since CommonSpirit Health was first on the platform and Mount Sinai and Houston Methodist followed. The company's own target is $100 million in client savings by the end of 2026."
         }
     ]
 }
