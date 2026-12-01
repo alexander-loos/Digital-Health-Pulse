@@ -19,11 +19,22 @@
   .legend { display: flex; gap: 6px 16px; flex-wrap: wrap; margin: 1rem 0 0.5rem; }
   .legend-item { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); }
   .legend-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--t); border: 1.5px solid var(--c); flex-shrink: 0; }
-  .chart-area { position: relative; width: 100%; height: 540px; overflow: hidden; }
+  .chart-area { position: relative; width: 100%; height: 560px; overflow: hidden; }
+  .bubble.tracked { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--navy); }
+  .tracked-dot { background: transparent; border: 2px solid var(--navy); box-shadow: 0 0 0 1.5px var(--paper) inset; }
+  .tooltip-cta { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--navy); }
+  .profile { display: none; margin: 1.5rem 0 0.5rem; max-width: 46em; }
+  .profile.open { display: block; }
+  .profile-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 0.9rem; }
+  .profile-name { font-family: var(--serif); font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
+  .profile-meta { font-size: 13px; color: var(--ink-3); margin: 0.25rem 0 0.75rem; }
+  .profile-text { font-family: var(--serif); font-size: 18px; line-height: 1.65; color: var(--ink-2); margin-bottom: 0.9rem; }
   .grid-line { position: absolute; background: var(--rule); }
   .axis-label { font-size: 12px; color: var(--ink-3); position: absolute; font-family: var(--sans); }
   .bubble { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; text-align: center; line-height: 1.25; background: var(--t); border: 1.5px solid var(--c); color: var(--c); transition: width 0.7s cubic-bezier(0.25,0.46,0.45,0.94), height 0.7s cubic-bezier(0.25,0.46,0.45,0.94), left 0.7s cubic-bezier(0.25,0.46,0.45,0.94), top 0.7s cubic-bezier(0.25,0.46,0.45,0.94), opacity 0.5s ease; }
   .bubble:hover { background: var(--c); color: var(--paper); z-index: 5; }
+  .bubble.tracked { cursor: pointer; }
+  .bubble:not(.tracked) { cursor: default; }
   .bubble-label { font-size: 11px; font-weight: 500; padding: 3px; pointer-events: none; font-family: var(--sans); }
   :root[data-theme="dark"] .bubble { background: color-mix(in srgb, var(--c) 45%, #141414); border-color: var(--t); color: var(--t); }
   :root[data-theme="dark"] .legend-dot { background: color-mix(in srgb, var(--c) 45%, #141414); border-color: var(--t); }
@@ -32,12 +43,23 @@
   .tooltip-row { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-3); margin-top: 3px; }
   .tooltip-val { color: var(--ink); font-weight: 500; }
   .tooltip-note { margin-top: 8px; font-size: 12px; color: var(--ink-2); line-height: 1.55; }
+  .axis-title { font-size: 12px; font-weight: 500; color: var(--ink-2); position: absolute; left: 0; top: 0; font-family: var(--sans); }
+  .band-line { position: absolute; width: 1px; background: var(--rule); opacity: 0.6; }
+  .ann-mark { position: absolute; width: 22px; height: 22px; border-radius: 50%; background: var(--paper); border: 1.5px solid var(--navy); color: var(--navy); font-family: var(--serif); font-weight: 700; font-size: 12px; line-height: 19px; text-align: center; cursor: default; z-index: 6; transition: opacity 0.4s ease; }
+  .ann-mark.hidden { opacity: 0; pointer-events: none; }
+  .ann-key { margin: 1.25rem 0 0.5rem; }
+  .ann-item { display: grid; grid-template-columns: 34px 52px minmax(0, 1fr); gap: 0.5rem; align-items: baseline; padding: 0.7rem 0; border-bottom: 1px solid var(--rule); }
+  .ann-item:first-child { border-top: 1px solid var(--rule); }
+  .ann-item.hidden { display: none; }
+  .ann-num { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--navy); line-height: 1.2; }
+  .ann-year { font-size: 13px; font-weight: 500; color: var(--ink-3); }
+  .ann-text { font-family: var(--serif); font-size: 17px; color: var(--ink); line-height: 1.5; }
   .stat-word { font-size: 22px; line-height: 1.15; padding-top: 0.6rem; }
   .note { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 2rem; margin-top: 2.5rem; }
   .note .sub-title { padding-top: 0.6rem; }
   .insight-text { font-family: var(--serif); font-size: 18px; color: var(--ink-2); line-height: 1.7; max-width: 40em; padding-top: 0.6rem; transition: opacity 0.35s ease; }
   .insight-text strong { color: var(--ink); font-weight: 600; }
-  @media (max-width: 720px) { .chart-area { height: 400px; } .note { grid-template-columns: 1fr; gap: 0.5rem; } }
+  @media (max-width: 720px) { .chart-area { height: 500px; } .ann-item { grid-template-columns: 30px 44px minmax(0, 1fr); } .ann-text { font-size: 16px; } .note { grid-template-columns: 1fr; gap: 0.5rem; } }
 </style>
 </head>
 <body>
@@ -64,14 +86,14 @@
 <main class="wrap">
   <section class="page-head settle" style="--d:0.45s">
     <h1 class="page-title">The Digital Health Landscape</h1>
-    <p class="page-desc">A visual map of where venture capital has flowed across the digital health ecosystem from 2021 to 2026, tracking more than 50 companies across nine sub-sectors by funding size, market maturity and momentum.</p>
+    <p class="page-desc">A visual map of where venture capital has flowed across the digital health ecosystem from 2021 to 2026, tracking more than 50 companies across nine sub-sectors by when they raised and how much.</p>
     <p class="page-meta"><strong>55</strong> companies mapped, <strong>9</strong> sub-sectors, updated <strong>November 30, 2026</strong></p>
   </section>
 
   <section class="section" style="margin-top:0.5rem">
     <div class="rule navy" style="--d:0.65s"></div>
     <h2 class="section-title">US digital health VC landscape, 2021 to 2026</h2>
-    <p class="viz-desc">Each bubble is a funded digital health company. Size shows total capital raised, left to right runs from early to mature markets, height shows funding momentum, and color marks the sub-sector. Hover any bubble for the company's mission and latest round.</p>
+    <p class="viz-desc">Each bubble is a funded digital health company, placed in the year of its round. The higher and bigger the bubble, the more total capital the company has raised, and color marks the sub-sector. The numbered markers point to my notes on each year, listed under the chart. Hover any bubble for the company's mission and latest round.</p>
     <div class="controls">
       <div class="year-btns">
         <button class="yr-btn active" onclick="setYear('all',this)">All years</button>
@@ -85,6 +107,8 @@
     </div>
     <div class="legend" id="legend"></div>
     <div class="chart-area" id="chart-area"><div class="tooltip" id="tooltip"></div></div>
+    <div class="profile" id="profile" aria-live="polite"></div>
+    <div class="ann-key" id="ann-key"></div>
     <div class="rule mid"></div>
     <div class="stats" id="stats-row"></div>
     <div class="rule"></div>
@@ -104,55 +128,103 @@
   </footer>
 </main>
 <script>
-// Landscape data now lives in landscape.json.
-let sectors=[],companies=[],insights={};
-let activeYear='all',bubbleEls={};
+// Landscape data lives in landscape.json; tracked-company write-ups come from companies.json.
+// Layout: year of the round runs left to right, total raised runs bottom to top (log scale).
+let sectors=[],companies=[],insights={},annotations=[],tracked={},volumes=[];
+let activeYear='all',bubbleEls={},markEls={},pos={};
+const yTicks=[25,50,100,250,500,1000];
 function sMeta(id){return sectors.find(s=>s.id===id)||{color:'#3F4652',text:'#E2E3E5',label:id};}
-function bSize(f){const mn=34,mx=100,mf=18,xf=1100;return mn+Math.pow((f-mf)/(xf-mf),0.55)*(mx-mn);}
+let K=1; // shrinks bubbles on narrow screens
+function bSize(f){const mn=30*K,mx=74*K,mf=25,xf=1100;return mn+Math.pow(Math.max(0,(f-mf)/(xf-mf)),0.55)*(mx-mn);}
+function lblSize(name,sz){if(K<0.9&&sz<34)return 0;let f=sz>58?11:9.5;if(name.length>11&&sz<50)f=8.5;return f;}
+function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+function chartH(){return document.getElementById('chart-area').offsetHeight||560;}
+function dims(){const area=document.getElementById('chart-area');return {W:area.offsetWidth||900,H:chartH(),P:{t:30,r:16,b:40,l:56}};}
+function years(){return [...new Set(companies.map(c=>c.year))].sort();}
+function yScale(v,d){const lo=Math.log(20),hi=Math.log(1400);return d.P.t+(1-(Math.log(v)-lo)/(hi-lo))*(d.H-d.P.t-d.P.b);}
+// Place bubbles: x starts at the middle of its year column, y is fixed by funding,
+// then overlapping bubbles get pushed apart (mostly sideways) and kept inside their column.
+function layout(d){
+  const ys=years(),bw=(d.W-d.P.l-d.P.r)/ys.length,out={};
+  const items=companies.map((c,i)=>{const yi=ys.indexOf(c.year),r=bSize(c.funding)/2,ty=yScale(c.funding,d);
+    const k=companies.filter((o,j)=>j<i&&o.year===c.year).length;
+    return {i,r,ty,y:ty,x:d.P.l+bw*(yi+0.5)+((k%2?1:-1)*Math.ceil(k/2)*6),lo:d.P.l+bw*yi,hi:d.P.l+bw*(yi+1)};});
+  for(let it=0;it<240;it++){
+    for(let a=0;a<items.length;a++)for(let b=a+1;b<items.length;b++){
+      const A=items[a],B=items[b],dx=B.x-A.x,dy=B.y-A.y,dist=Math.hypot(dx,dy)||0.01,min=A.r+B.r+2;
+      if(dist<min){const push=(min-dist)/2,ux=dx/dist,uy=dy/dist;A.x-=ux*push;B.x+=ux*push;A.y-=uy*push*0.35;B.y+=uy*push*0.35;}
+    }
+    items.forEach(o=>{o.x=Math.min(o.hi-o.r,Math.max(o.lo+o.r,o.x));o.y+=(o.ty-o.y)*0.08;o.y=Math.min(d.H-d.P.b-o.r,Math.max(d.P.t+o.r,o.y));});
+  }
+  items.forEach(o=>out[o.i]={x:o.x,y:o.y,r:o.r});
+  return {out,bw,ys};
+}
 function initBubbles(){
   const area=document.getElementById('chart-area');
-  area.querySelectorAll('.bubble,.grid-line,.axis-label').forEach(e=>e.remove());
-  bubbleEls={};
-  const tooltip=document.getElementById('tooltip');
-  const W=area.offsetWidth||900,H=540,P={t:24,r:24,b:44,l:48};
-  for(let i=1;i<=4;i++){const yP=i*20,yPx=P.t+((100-yP)/100)*(H-P.t-P.b);const ln=document.createElement('div');ln.className='grid-line';ln.style.cssText=`left:${P.l}px;right:${P.r}px;top:${yPx}px;height:1px;`;area.appendChild(ln);const lb=document.createElement('div');lb.className='axis-label';lb.style.cssText=`left:6px;top:${yPx-7}px;`;lb.textContent=`${yP}%`;area.appendChild(lb);}
-  ['Early','Growth','Late','Mature'].forEach((s,i)=>{const xPx=P.l+((i+1)*20/100)*(W-P.l-P.r);const lb=document.createElement('div');lb.className='axis-label';lb.style.cssText=`bottom:10px;left:${xPx-18}px;`;lb.textContent=s;area.appendChild(lb);});
+  area.querySelectorAll('.bubble,.grid-line,.axis-label,.axis-title,.band-line,.ann-mark').forEach(e=>e.remove());
+  bubbleEls={};markEls={};
+  const tooltip=document.getElementById('tooltip'),d=dims();K=Math.max(0.5,Math.min(1,d.W/980));const L=layout(d);pos=L.out;
+  yTicks.forEach(v=>{const y=yScale(v,d);const ln=document.createElement('div');ln.className='grid-line';ln.style.cssText=`left:${d.P.l}px;right:${d.P.r}px;top:${y}px;height:1px;`;area.appendChild(ln);
+    const lb=document.createElement('div');lb.className='axis-label';lb.style.cssText=`left:0;top:${y-8}px;`;lb.textContent=v>=1000?'$'+v/1000+'B':'$'+v+'M';area.appendChild(lb);});
+  const at=document.createElement('div');at.className='axis-title';at.textContent='Total raised';area.appendChild(at);
+  L.ys.forEach((yr,i)=>{const cx=d.P.l+L.bw*(i+0.5);const lb=document.createElement('div');lb.className='axis-label';lb.style.cssText=`bottom:8px;left:${cx-16}px;width:32px;text-align:center;`;lb.textContent=yr;area.appendChild(lb);
+    if(i>0){const bl=document.createElement('div');bl.className='band-line';bl.style.cssText=`left:${d.P.l+L.bw*i}px;top:${d.P.t}px;bottom:${d.P.b}px;`;area.appendChild(bl);}});
   companies.forEach((c,idx)=>{
-    const m=sMeta(c.sector),sz=bSize(c.funding);
-    const xPx=P.l+(c.x/100)*(W-P.l-P.r)-sz/2,yPx=P.t+((100-c.y)/100)*(H-P.t-P.b)-sz/2;
-    const b=document.createElement('div');b.className='bubble';
-    b.style.cssText=`width:${sz}px;height:${sz}px;left:${xPx}px;top:${yPx}px;--c:${m.color};--t:${m.text};opacity:1;`;
-    b.innerHTML=`<span class="bubble-label" style="font-size:${sz>65?11:10}px;">${c.name}</span>`;
-    b.addEventListener('mouseenter',()=>{tooltip.style.display='block';tooltip.innerHTML=`<div class="tooltip-name">${c.name}</div><div class="tooltip-row"><span>${m.label}</span></div><div class="tooltip-row"><span>Total raised</span><span class="tooltip-val">$${c.funding}M</span></div><div class="tooltip-row"><span>Stage</span><span class="tooltip-val">${c.stage}</span></div><div class="tooltip-row"><span>Year</span><span class="tooltip-val">${c.year}</span></div><div class="tooltip-note">${c.note}</div>`;});
-    b.addEventListener('mousemove',(e)=>{const r=area.getBoundingClientRect();let tx=e.clientX-r.left+14,ty=e.clientY-r.top+14;if(tx+220>W)tx=tx-240;if(ty+200>H)ty=ty-210;tooltip.style.left=tx+'px';tooltip.style.top=ty+'px';});
+    const m=sMeta(c.sector),p=pos[idx],sz=p.r*2,t=tracked[c.name];
+    const b=document.createElement('div');b.className='bubble'+(t?' tracked':'');
+    b.style.cssText=`width:${sz}px;height:${sz}px;left:${p.x-p.r}px;top:${p.y-p.r}px;--c:${m.color};--t:${m.text};`;
+    const fs=lblSize(c.name,sz);b.innerHTML=`<span class="bubble-label" style="font-size:${fs||9}px;${fs?'':'display:none;'}">${c.name}</span>`;
+    b.addEventListener('mouseenter',()=>{tooltip.style.display='block';tooltip.innerHTML=`<div class="tooltip-name">${c.name}</div><div class="tooltip-row"><span>${m.label}</span></div><div class="tooltip-row"><span>Total raised</span><span class="tooltip-val">$${c.funding}M</span></div><div class="tooltip-row"><span>Stage</span><span class="tooltip-val">${c.stage}</span></div><div class="tooltip-row"><span>Year</span><span class="tooltip-val">${c.year}</span></div><div class="tooltip-note">${c.note}</div>${t?'<div class="tooltip-cta">Profiled in the Tracker. Click to read.</div>':''}`;});
+    b.addEventListener('mousemove',(e)=>{const r=area.getBoundingClientRect();let tx=e.clientX-r.left+14,ty=e.clientY-r.top+14;if(tx+260>d.W)tx=tx-280;if(ty+230>d.H)ty=ty-240;tooltip.style.left=tx+'px';tooltip.style.top=ty+'px';});
     b.addEventListener('mouseleave',()=>{tooltip.style.display='none';});
+    if(t) b.addEventListener('click',()=>{tooltip.style.display='none';showProfile(c.name);});
     area.appendChild(b);bubbleEls[idx]=b;
+  });
+  annotations.forEach(a=>{
+    const idx=companies.findIndex(c=>c.name===a.anchor);if(idx<0)return;const p=pos[idx];
+    const mk=document.createElement('div');mk.className='ann-mark';mk.textContent=a.n;
+    let mx=p.x+p.r*0.62,my=p.y-p.r*0.62-11;mx=Math.min(d.W-24,mx);my=Math.max(0,my);
+    mk.style.left=mx+'px';mk.style.top=my+'px';mk.title=a.text;area.appendChild(mk);markEls[a.n]=mk;
   });
   applyFilter();
 }
 function applyFilter(){
-  const area=document.getElementById('chart-area');
-  const W=area.offsetWidth||900,H=540,P={t:24,r:24,b:44,l:48};
   companies.forEach((c,idx)=>{
-    const el=bubbleEls[idx];if(!el)return;
-    const vis=activeYear==='all'||c.year===activeYear;
-    el.style.opacity=vis?'1':'0.05';
-    const sz=vis?bSize(c.funding):18;
-    const xPx=P.l+(c.x/100)*(W-P.l-P.r)-sz/2,yPx=P.t+((100-c.y)/100)*(H-P.t-P.b)-sz/2;
-    el.style.width=sz+'px';el.style.height=sz+'px';el.style.left=xPx+'px';el.style.top=yPx+'px';
-    const lbl=el.querySelector('.bubble-label');lbl.style.fontSize=(sz>65?11:10)+'px';lbl.style.opacity=vis?'1':'0';
+    const el=bubbleEls[idx];if(!el)return;const p=pos[idx];
+    const vis=activeYear==='all'||c.year===activeYear,sz=vis?p.r*2:14;
+    el.style.opacity=vis?'1':'0.12';el.style.width=sz+'px';el.style.height=sz+'px';el.style.left=(p.x-sz/2)+'px';el.style.top=(p.y-sz/2)+'px';
+    el.querySelector('.bubble-label').style.opacity=vis?'1':'0';
   });
+  annotations.forEach(a=>{const on=activeYear==='all'||a.year===activeYear;if(markEls[a.n])markEls[a.n].classList.toggle('hidden',!on);});
+  document.getElementById('ann-key').innerHTML=annotations.map(a=>`<div class="ann-item${(activeYear==='all'||a.year===activeYear)?'':' hidden'}"><div class="ann-num">${a.n}</div><div class="ann-year">${a.year}</div><div class="ann-text">${a.text}</div></div>`).join('');
   const fil=activeYear==='all'?companies:companies.filter(c=>c.year===activeYear);
   const tot=fil.reduce((a,c)=>a+c.funding,0),avg=Math.round(tot/fil.length);
   const topId=Object.entries(fil.reduce((acc,c)=>{acc[c.sector]=(acc[c.sector]||0)+c.funding;return acc;},{})).sort((a,b)=>b[1]-a[1])[0][0];
   document.getElementById('stats-row').innerHTML=`<div class="stat"><div class="stat-num">$${tot>=1000?(tot/1000).toFixed(1)+'B':tot+'M'}</div><div class="stat-lbl">Capital shown</div></div><div class="stat"><div class="stat-num">${fil.length}</div><div class="stat-lbl">Companies</div></div><div class="stat"><div class="stat-num">$${avg}M</div><div class="stat-lbl">Average raise</div></div><div class="stat"><div class="stat-num stat-word">${sMeta(topId).label}</div><div class="stat-lbl">Top sector</div></div>`;
   const ins=document.getElementById('insight-text');ins.style.opacity='0';
   setTimeout(()=>{ins.innerHTML=insights[activeYear]||insights.all;ins.style.opacity='1';},300);
-  document.getElementById('legend').innerHTML=sectors.map(s=>`<div class="legend-item"><div class="legend-dot" style="--c:${s.color};--t:${s.text};"></div>${s.label}</div>`).join('');
+  document.getElementById('legend').innerHTML=sectors.map(s=>`<div class="legend-item"><div class="legend-dot" style="--c:${s.color};--t:${s.text};"></div>${s.label}</div>`).join('')+`<div class="legend-item"><div class="legend-dot tracked-dot"></div>Profiled in the Tracker, click to read</div>`;
 }
+function showProfile(name){
+  const t=tracked[name];if(!t)return;
+  const v=volumes.find(x=>x.number===t.volume);
+  const panel=document.getElementById('profile');
+  panel.innerHTML=`<div class="rule navy"></div><div class="profile-head"><h3 class="profile-name">${t.name}</h3><button class="tool-btn" onclick="closeProfile()" aria-label="Close">Close</button></div>
+    <p class="profile-meta">${t.sector}, ${t.stage}. Profiled in ${v?`Vol. ${v.number}, ${v.label}`:'the Tracker'}.</p>
+    <p class="profile-text">${t.short||''}</p>
+    <a class="text-link" href="index.html?vol=${t.volume}#co-${slug(t.name)}">Read the full take in the Tracker</a>`;
+  panel.classList.add('open');
+  panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function closeProfile(){const p=document.getElementById('profile');p.classList.remove('open');p.innerHTML='';}
 function setYear(y,btn){activeYear=y;document.querySelectorAll('.yr-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');applyFilter();}
-fetch("landscape.json").then(r=>r.json()).then(d=>{sectors=d.sectors;companies=d.companies;insights=d.insights;initBubbles();});
-window.addEventListener('resize',initBubbles);
+Promise.all([fetch("landscape.json").then(r=>r.json()),fetch("companies.json").then(r=>r.json()).catch(()=>({companies:[],meta:{}}))]).then(([d,c])=>{
+  sectors=d.sectors;companies=d.companies;insights=d.insights;annotations=d.annotations||[];
+  (c.companies||[]).forEach(x=>{tracked[x.name]={...x,volume:x.volume||1};});
+  volumes=(c.meta&&c.meta.volumes)||[];
+  initBubbles();
+});
+let rz;window.addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(initBubbles,120);});
 </script>
 </body>
 </html>
