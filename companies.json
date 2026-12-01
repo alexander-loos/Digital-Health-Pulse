@@ -1,7 +1,7 @@
 {
     "meta": {
         "coverage": "US Health Tech",
-        "lastUpdated": "July 31, 2026",
+        "lastUpdated": "November 30, 2026",
         "volumes": [
             {
                 "number": 1,
@@ -18,6 +18,12 @@
                 "label": "July 2026",
                 "updated": "July 31, 2026",
                 "note": "Rock Health's midyear count came out in July, and it shows US digital health startups raised $7.4 billion in the first half of 2026, a billion more than a year earlier on almost the same number of deals. The money is pooling, though, with rounds of $100 million or more taking 45% of it. This volume follows that pattern, since the biggest checks went to companies that could already point to paying customers, from drugmakers using Chai's models to half a million Function members."
+            },
+            {
+                "number": 4,
+                "label": "November 2026",
+                "updated": "November 30, 2026",
+                "note": "Rock Health counted $3.7 billion raised by US digital health startups in the third quarter of 2026 across 114 deals, which puts the year at $11.1 billion through September, already above the $9.9 billion raised by the same point in 2025. The money keeps getting more concentrated, with the average deal this year climbing to $31 million. The biggest checks since August went to companies with real numbers behind them, like Thyme Care's profits and Cityblock's $2.2 billion in revenue."
             }
         ]
     },
@@ -261,6 +267,86 @@
             "take": "Most hospitals buy AI one tool at a time, a note-taker here and an imaging reader there, and end up with a drawer full of logins. Bunkerhill takes the opposite approach with Carebricks, a platform that lets a health system's own doctors and staff turn their ideas into AI agents that run inside the hospital. It's live at Cleveland Clinic and Intermountain Health, and the University of Texas Medical Branch alone runs more than 20 of its agents. Khosla Ventures led a $25 million Series B that brings total funding to $55 million, with Sequoia investing again. That's a small check next to the rest of this volume, but the customer list punches well above it. The real threat is Epic, the software most big hospitals already run on, which keeps adding its own AI features and would happily be the only platform a hospital ever needs.",
             "added": "July 31, 2026",
             "volume": 3
+        },
+        {
+            "name": "Forus",
+            "url": "forus.com",
+            "sector": "Healthcare AI Agents",
+            "tagClass": "tag-cyan",
+            "stage": "Series C",
+            "funding": "$150M",
+            "fundingDate": "Sep 2026",
+            "totalRaised": "$300M+",
+            "leadInvestor": "Bain Capital Ventures",
+            "model": "B2B",
+            "score": 83,
+            "take": "Between a doctor writing a prescription for an expensive drug and the patient actually starting it, there's a pile of paperwork that can stall treatment for weeks. Someone has to get prior authorization (the step where insurance makes your doctor ask permission before it agrees to pay) and then hunt down financial help and a pharmacy that will fill it. Forus, which used to be called Tandem, hands that job to AI agents. Bain Capital Ventures led a $150 million Series C at a $3 billion valuation, triple its last price, and every existing institutional investor put in more. That kind of insider vote is the strongest signal in this volume. The reach backs it up, since providers in all 50 states use it and more than a third of the country's providers in its first specialty have signed on. What's missing is any revenue number, so I'm watching whether the push into every other specialty holds up once the easy wins are gone.",
+            "added": "November 30, 2026",
+            "volume": 4
+        },
+        {
+            "name": "Thyme Care",
+            "url": "thymecare.com",
+            "sector": "Care Navigation",
+            "tagClass": "tag-teal",
+            "stage": "Series E",
+            "funding": "$125M+",
+            "fundingDate": "Sep 2026",
+            "totalRaised": "$222M+ (Series D and E)",
+            "leadInvestor": "Morgan Health",
+            "model": "B2B",
+            "score": 81,
+            "take": "Getting cancer treatment in the US often means juggling a handful of specialists and a stack of insurance calls on your own. Thyme Care fills that gap for health plans and employers, giving patients a care team that tracks their treatment and catches problems before they turn into an ER visit. It runs on value-based care, meaning the company earns more when the total cost of care goes down instead of billing for more visits. Morgan Health, JPMorgan's health arm, led a Series E of more than $125 million at a valuation above $2 billion, with Humana and CVS Health Ventures joining. Growth is what stands out here. Thyme went from about 10,000 actively treated patients at the end of 2024 to 135,000 by August 2026, and executives say it's already profitable. Its claim of 5% to 10% savings comes from the company itself, though, so I'm watching whether plans renew when those contracts come up.",
+            "added": "November 30, 2026",
+            "volume": 4
+        },
+        {
+            "name": "Cityblock Health",
+            "url": "cityblock.com",
+            "sector": "Value-Based Care",
+            "tagClass": "tag-amber",
+            "stage": "Series E",
+            "funding": "$116M",
+            "fundingDate": "Aug 2026",
+            "totalRaised": "$900M+",
+            "leadInvestor": "General Catalyst",
+            "model": "B2B",
+            "score": 75,
+            "take": "Cityblock is an older name, so think of this as a check-in rather than a discovery. The Brooklyn company provides primary and behavioral health care for people on Medicaid, the government insurance for low-income Americans, plus those who qualify for both Medicaid and Medicare. It's a value-based care company, so it earns more when members stay healthy and out of the hospital. General Catalyst led a $116 million Series E that pushes total funding past $900 million, and Cityblock is buying Homeward Health in an all-stock deal to reach rural Medicare patients. Annualized revenue hit $2.2 billion, up 77% in a year, and it now works with 18 health plans compared with five in 2021. My worry is the price tag. Its 2021 round valued it around $5.7 billion and this one came with no new valuation, a silence that makes me think the number didn't go up. I'm watching whether Homeward adds margin or just adds members.",
+            "added": "November 30, 2026",
+            "volume": 4
+        },
+        {
+            "name": "Vitalize",
+            "url": "vitalize.care",
+            "sector": "Health System Operations",
+            "tagClass": "tag-amber",
+            "stage": "Series A",
+            "funding": "$31M",
+            "fundingDate": "Oct 2026",
+            "totalRaised": "Not disclosed",
+            "leadInvestor": "Oak HC/FT",
+            "model": "B2B",
+            "score": 71,
+            "take": "A lot of hospitals still build nurse schedules out of spreadsheets and group texts, then pay steep rates for agency nurses when the math falls apart. Vitalize, a Y Combinator company from San Francisco, swaps that for AI software that plugs into a hospital's medical record and payroll systems to plan shifts and predict how many patients are coming. Oak HC/FT led a $31 million Series A. That's a modest round, but the customer list reads like a much later company, with more than 15 health systems on multi-year contracts, including Northwestern Medicine and Allina Health. The best number comes from St. Luke's Health, which says it cut spending on premium labor, the expensive overtime and agency staff, by 54% in 12 weeks. Savings like that are easy to sell to a CFO. The catch is that hospitals already own scheduling tools, so I'm watching whether Vitalize can grow into patient flow before Epic or the big workforce vendors copy it.",
+            "added": "November 30, 2026",
+            "volume": 4
+        },
+        {
+            "name": "Midstream Health",
+            "url": "midstreamhealth.com",
+            "sector": "Revenue Cycle Automation",
+            "tagClass": "tag-purple",
+            "stage": "Series A",
+            "funding": "$20M",
+            "fundingDate": "Oct 2026",
+            "totalRaised": "$29.2M",
+            "leadInvestor": "Valtruis",
+            "model": "B2B",
+            "score": 66,
+            "take": "Big hospital systems lose money in places nobody has time to look, like a supplier charging more than the contract says or an insurer paying less than it owes. Midstream Health sells AI that checks a hospital's contracts against what actually got paid, flags the gaps and can even file the claim to get the money back. Valtruis led a $20 million Series A, with a16z and CommonSpirit Ventures joining, which brings total funding to $29.2 million. It's the smallest check in this volume, and it made the cut because of who's using it. CommonSpirit Health was the first system on the platform, and Mount Sinai, Houston Methodist, Keck Medicine of USC and Fairview Health Services have followed. The CEO says Midstream is on pace for $100 million in client savings by the end of 2026, but that figure is the company's own target and nobody outside has checked it. I'm watching whether those savings hold up against the recovery audits that consulting firms already sell.",
+            "added": "November 30, 2026",
+            "volume": 4
         }
     ]
 }
