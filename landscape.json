@@ -64,7 +64,7 @@
       "x": 80,
       "y": 65,
       "year": "2021",
-      "note": "A vertically integrated D2C telehealth platform covering men's health, women's health, and weight management. Currently generating ~$370M annually from GLP-1 prescriptions via partnerships with Eli Lilly and Novo Nordisk."
+      "note": "A vertically integrated D2C telehealth platform covering men's health, women's health, and weight management, including GLP-1 weight loss prescriptions."
     },
     {
       "name": "Hims & Hers",
@@ -74,7 +74,7 @@
       "x": 86,
       "y": 58,
       "year": "2021",
-      "note": "A publicly traded D2C telehealth company offering treatments for sexual health, hair loss, mental health, and weight management. Competes directly with Ro in the GLP-1 market with a $499/month Wegovy offering."
+      "note": "A publicly traded D2C telehealth company offering treatments for sexual health, hair loss, mental health, and weight management. Competes directly with Ro in the GLP-1 weight loss market."
     },
     {
       "name": "Whoop",
@@ -89,12 +89,12 @@
     {
       "name": "Cityblock Health",
       "sector": "care-nav",
-      "funding": 370,
-      "stage": "Series D",
-      "x": 55,
-      "y": 52,
-      "year": "2021",
-      "note": "A value-based care company focused on underserved Medicaid and low-income Medicare populations. Combines community health workers, technology, and clinical services to address social determinants of health."
+      "funding": 900,
+      "stage": "Series E",
+      "x": 86,
+      "y": 68,
+      "year": "2026",
+      "note": "Value-based care for Medicaid and dual-eligible members, with $2.2B in annualized revenue. Raised a $116M Series E led by General Catalyst in August 2026 and is acquiring Homeward Health."
     },
     {
       "name": "Brightline",
@@ -565,6 +565,46 @@
       "y": 66,
       "year": "2026",
       "note": "Carebricks lets health systems build their own AI agents, live at Cleveland Clinic, UTMB and Intermountain. Raised a $25M Series B led by Khosla Ventures in July 2026."
+    },
+    {
+      "name": "Forus",
+      "sector": "ai-agents",
+      "funding": 300,
+      "stage": "Series C",
+      "x": 42,
+      "y": 88,
+      "year": "2026",
+      "note": "AI agents that clear insurance approvals and pharmacy steps so patients can start specialty drugs sooner. Raised a $150M Series C led by Bain Capital Ventures in September 2026 at a $3B valuation."
+    },
+    {
+      "name": "Thyme Care",
+      "sector": "care-nav",
+      "funding": 222,
+      "stage": "Series E",
+      "x": 90,
+      "y": 92,
+      "year": "2026",
+      "note": "Cancer care navigation for health plans and employers, available to 10.5 million people. Raised a $125M+ Series E led by Morgan Health in September 2026 at a valuation above $2B and says it is profitable."
+    },
+    {
+      "name": "Vitalize",
+      "sector": "analytics",
+      "funding": 31,
+      "stage": "Series A",
+      "x": 38,
+      "y": 76,
+      "year": "2026",
+      "note": "AI staffing and scheduling software used by more than 15 health systems. Raised a $31M Series A led by Oak HC/FT in October 2026."
+    },
+    {
+      "name": "Midstream Health",
+      "sector": "insurance",
+      "funding": 29,
+      "stage": "Series A",
+      "x": 22,
+      "y": 62,
+      "year": "2026",
+      "note": "AI that finds pricing errors and underpayments in health system finances, used by CommonSpirit and Mount Sinai. Raised a $20M Series A led by Valtruis in October 2026."
     }
   ],
   "insights": {
@@ -573,7 +613,7 @@
     "2023": "2023 was a year of consolidation and flight to quality as the broader tech downturn compressed multiples and forced discipline. <strong>Hinge Health, Omada, and Tempus AI</strong> secured late-stage rounds signaling IPO readiness, while mental health and chronic disease management emerged as durable employer benefit categories. AI documentation began its quiet ascent — Ambience and Commure both raised in 2023, planting the seeds for the ambient AI wave that would define 2025.",
     "2024": "2024 was the year ambient clinical AI crossed from pilot to production. <strong>Abridge, Ambience, and Suki</strong> collectively raised over $800M as health systems moved decisively to enterprise contracts. Care navigation saw its defining consolidation moment — Transcarent's $621M merger with Accolade. Payer AI also matured, with Anterior and Cohere Health closing meaningful rounds on demonstrated ROI rather than promise.",
     "2025": "2025 was defined by two macro forces: the <strong>AI drug discovery supercycle</strong> and the maturation of clinical AI infrastructure. Isomorphic Labs and Lila Sciences alone absorbed over $1.1B, signaling that deep-tech life science AI has entered a new capital intensity regime. On the care delivery side, Abridge's $5.3B valuation and Hinge Health's IPO filing marked the arrival of digital health's second generation of public-market-ready companies.",
-    "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient.",
+    "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient. Since August, the agent story has moved from the front desk into the back office. Forus raised at a $3 billion valuation to clear insurance paperwork for specialty drugs, while smaller companies like <strong>Vitalize and Midstream Health</strong> sell AI that fixes hospital staffing and finance. Value-based care came back into favor too, as Thyme Care and Cityblock raised more than $240 million between them on the strength of profits and revenue growth.",
     "all": "Across the full dataset, capital concentration in digital health has undergone a meaningful structural shift since 2021. Early broad-market enthusiasm — characterized by large rounds into telehealth platforms and consumer wearables — has given way to targeted infrastructure-layer bets. <strong>AI-native clinical tools, ambient documentation, and payer workflow automation</strong> are absorbing the largest share of late-stage conviction capital heading into 2026. The companies commanding the highest valuations today are no longer platform plays; they are deeply integrated workflow tools with measurable ROI."
   }
 }

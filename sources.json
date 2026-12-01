@@ -9,8 +9,8 @@
       "method": "rss",
       "use_for": "Big health and biotech news, policy, FDA decisions. Many articles are paywalled (STAT+), so use headlines and summaries as signals, then confirm details elsewhere.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works"
+      "last_tested": "2026-12-01",
+      "status": "not reached this run (automated fetch not approved in unattended run); try again next run"
     },
     {
       "name": "Fierce Biotech",
@@ -18,8 +18,8 @@
       "method": "search",
       "use_for": "Large trends and comparisons between big players: pharma deals, layoffs, clinical readouts, AI drug discovery.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "feed blocked and page returned old content; use web search for site:fiercebiotech.com"
+      "last_tested": "2026-12-01",
+      "status": "works via the Fierce Biotech Fundraising Tracker '26 page (fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26)"
     },
     {
       "name": "Fierce Healthcare",
@@ -27,8 +27,8 @@
       "method": "rss",
       "use_for": "Health tech side of Fierce: payers, providers, digital health companies, AI in care delivery.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works (feed is a bit messy, dates out of order)"
+      "last_tested": "2026-12-01",
+      "status": "feed not reached this run; individual Fierce Healthcare articles load fine. Their Fundraising Tracker page stopped updating in mid-July"
     },
     {
       "name": "a16z Bio + Health",
@@ -36,8 +36,8 @@
       "method": "page",
       "use_for": "New investments and theses from a top health tech VC. 'Investing in X' posts are early signals of who is getting funded.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works, but posts show no dates; check each new name against the news"
+      "last_tested": "2026-12-01",
+      "status": "page not reached this run; individual announcement pages found through search do load"
     },
     {
       "name": "Sequoia Stories",
@@ -45,8 +45,8 @@
       "method": "page",
       "use_for": "Portfolio announcements and founder profiles. Mostly non-health, so only keep healthcare items.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works, no dates, little healthcare content"
+      "last_tested": "2026-12-01",
+      "status": "not reached this run, and search turned up no healthcare posts"
     },
     {
       "name": "Crunchbase News: Health, Wellness and Biotech",
@@ -54,8 +54,8 @@
       "method": "rss",
       "use_for": "Funding rounds with amounts, investors and valuations. The weekly 'biggest rounds' roundup is the best single place to find new companies.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works"
+      "last_tested": "2026-12-01",
+      "status": "feed not reached this run; search found no usable Aug to Nov 2026 posts"
     },
     {
       "name": "PR Newswire: Health",
@@ -63,8 +63,8 @@
       "method": "rss",
       "use_for": "Company press releases announcing raises, launches and partnerships. Very noisy: only keep US health tech funding and product news.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works"
+      "last_tested": "2026-12-01",
+      "status": "feed not reached this run; individual press releases reached through trade articles"
     },
     {
       "name": "Rock Health",
@@ -72,18 +72,25 @@
       "method": "search",
       "use_for": "The standard quarterly US digital health funding reports. Use for market-level numbers in the market take.",
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "page blocked; use web search for the latest Rock Health funding report"
+      "last_tested": "2026-12-01",
+      "status": "works via web search (Q3 2026 report found through HIT Consultant and Rock Health newsletter)"
     },
     {
       "name": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/",
       "method": "page",
       "use_for": "Ticker watch only: stock prices of public health tech companies used as comparisons for the startups. Add the ticker to the end of the url.",
-      "tickers": ["HIMS", "TDOC", "DOCS", "TEM", "RXRX", "WAY"],
+      "tickers": [
+        "HIMS",
+        "TDOC",
+        "DOCS",
+        "TEM",
+        "RXRX",
+        "WAY"
+      ],
       "active": true,
-      "last_tested": "2026-11-24",
-      "status": "works, prices can lag a day or more; always print the date shown"
+      "last_tested": "2026-12-01",
+      "status": "blocked this run (fetch not approved in unattended run); no prices pulled"
     }
   ]
 }
