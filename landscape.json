@@ -608,12 +608,50 @@
     }
   ],
   "insights": {
-    "2021": "2021 was the apex of pandemic-era digital health exuberance. Capital flooded into <strong>telehealth, consumer wearables, and D2C health platforms</strong> as remote care became normalized and investors extrapolated pandemic-era engagement permanently forward. Ro, Hims & Hers, and Whoop led a cohort defined by consumer scale and brand-driven growth. In parallel, oncology AI and gene editing attracted early deep-tech capital — a quieter signal that proved far more durable than the consumer wave.",
-    "2022": "2022 brought the broadest funding environment in digital health history, with large rounds distributed across nearly every sub-sector simultaneously. <strong>Tempus AI, Lyra Health, Recursion, and Oura</strong> each raised at valuations that reflected peak market optimism. The vintage is notable for its breadth and its casualties — Forward Health and Pear Therapeutics both raised significant capital in this cohort before shutting down, illustrating the limits of scale without sustainable business models.",
-    "2023": "2023 was a year of consolidation and flight to quality as the broader tech downturn compressed multiples and forced discipline. <strong>Hinge Health, Omada, and Tempus AI</strong> secured late-stage rounds signaling IPO readiness, while mental health and chronic disease management emerged as durable employer benefit categories. AI documentation began its quiet ascent — Ambience and Commure both raised in 2023, planting the seeds for the ambient AI wave that would define 2025.",
-    "2024": "2024 was the year ambient clinical AI crossed from pilot to production. <strong>Abridge, Ambience, and Suki</strong> collectively raised over $800M as health systems moved decisively to enterprise contracts. Care navigation saw its defining consolidation moment — Transcarent's $621M merger with Accolade. Payer AI also matured, with Anterior and Cohere Health closing meaningful rounds on demonstrated ROI rather than promise.",
+    "2021": "2021 was the apex of pandemic-era digital health exuberance. Capital flooded into <strong>telehealth, consumer wearables, and D2C health platforms</strong> as remote care became normalized and investors extrapolated pandemic-era engagement permanently forward. Ro, Hims & Hers, and Whoop led a cohort defined by consumer scale and brand-driven growth. In parallel, oncology AI and gene editing attracted early deep-tech capital, a quieter signal that proved far more durable than the consumer wave.",
+    "2022": "2022 brought the broadest funding environment in digital health history, with large rounds distributed across nearly every sub-sector simultaneously. <strong>Tempus AI, Lyra Health, Recursion, and Oura</strong> each raised at valuations that reflected peak market optimism. The vintage is notable for its breadth and its casualties. Forward Health and Pear Therapeutics both raised significant capital in this cohort before shutting down, illustrating the limits of scale without sustainable business models.",
+    "2023": "2023 was a year of consolidation and flight to quality as the broader tech downturn compressed multiples and forced discipline. <strong>Hinge Health, Omada, and Tempus AI</strong> secured late-stage rounds signaling IPO readiness, while mental health and chronic disease management emerged as durable employer benefit categories. AI documentation began its quiet ascent, as Ambience and Commure both raised in 2023, planting the seeds for the ambient AI wave that would define 2025.",
+    "2024": "2024 was the year ambient clinical AI crossed from pilot to production. <strong>Abridge, Ambience, and Suki</strong> collectively raised over $800M as health systems moved decisively to enterprise contracts. Care navigation saw its defining consolidation moment with Transcarent's $621M merger with Accolade. Payer AI also matured, with Anterior and Cohere Health closing meaningful rounds on demonstrated ROI rather than promise.",
     "2025": "2025 was defined by two macro forces: the <strong>AI drug discovery supercycle</strong> and the maturation of clinical AI infrastructure. Isomorphic Labs and Lila Sciences alone absorbed over $1.1B, signaling that deep-tech life science AI has entered a new capital intensity regime. On the care delivery side, Abridge's $5.3B valuation and Hinge Health's IPO filing marked the arrival of digital health's second generation of public-market-ready companies.",
     "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient. Since August, the agent story has moved from the front desk into the back office. Forus raised at a $3 billion valuation to clear insurance paperwork for specialty drugs, while smaller companies like <strong>Vitalize and Midstream Health</strong> sell AI that fixes hospital staffing and finance. Value-based care came back into favor too, as Thyme Care and Cityblock raised more than $240 million between them on the strength of profits and revenue growth.",
-    "all": "Across the full dataset, capital concentration in digital health has undergone a meaningful structural shift since 2021. Early broad-market enthusiasm — characterized by large rounds into telehealth platforms and consumer wearables — has given way to targeted infrastructure-layer bets. <strong>AI-native clinical tools, ambient documentation, and payer workflow automation</strong> are absorbing the largest share of late-stage conviction capital heading into 2026. The companies commanding the highest valuations today are no longer platform plays; they are deeply integrated workflow tools with measurable ROI."
-  }
+    "all": "Across the full dataset, capital concentration in digital health has undergone a meaningful structural shift since 2021. Early broad-market enthusiasm, characterized by large rounds into telehealth platforms and consumer wearables, has given way to targeted infrastructure-layer bets. <strong>AI-native clinical tools, ambient documentation, and payer workflow automation</strong> are absorbing the largest share of late-stage conviction capital heading into 2026. The companies commanding the highest valuations today are no longer platform plays; they are deeply integrated workflow tools with measurable ROI."
+  },
+  "annotations": [
+    {
+      "n": 1,
+      "year": "2021",
+      "anchor": "Ro",
+      "text": "Peak telehealth. Ro raises past $1B riding the lockdown wave."
+    },
+    {
+      "n": 2,
+      "year": "2022",
+      "anchor": "Lyra Health",
+      "text": "Mental health still gets the big checks, even as interest rates start climbing."
+    },
+    {
+      "n": 3,
+      "year": "2023",
+      "anchor": "Hinge Health",
+      "text": "Only the survivors get funded. The money goes to companies already lining up IPOs."
+    },
+    {
+      "n": 4,
+      "year": "2024",
+      "anchor": "Ambience Healthcare",
+      "text": "The ambient scribe wave starts, with AI that listens to the visit and writes the doctor's notes."
+    },
+    {
+      "n": 5,
+      "year": "2025",
+      "anchor": "Abridge",
+      "text": "Scribes go mainstream. Abridge raises $550M in a single year."
+    },
+    {
+      "n": 6,
+      "year": "2026",
+      "anchor": "Forus",
+      "text": "Agents take over. AI stops suggesting and starts doing the work."
+    }
+  ]
 }
