@@ -27,6 +27,7 @@
   .hero-desc { font-family: var(--serif); font-size: 21px; line-height: 1.5; color: var(--ink-2); max-width: 32em; margin-bottom: 1.75rem; }
   .vol-note { font-size: 15px; color: var(--ink-2); border-left: 3px solid var(--navy); padding-left: 12px; margin-bottom: 1.5rem; display: none; max-width: 40em; }
   .vol-note.show { display: block; }
+  .vol-note-kicker { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); margin-bottom: 0.35rem; }
   .hero-actions { display: flex; align-items: baseline; gap: 2rem; flex-wrap: wrap; }
   .hero-meta { font-size: 14px; color: var(--ink-3); }
   .hero-meta strong { color: var(--ink); font-weight: 500; }
@@ -122,7 +123,7 @@
   <section class="hero">
     <div class="settle" style="--d:0.55s">
       <h1 class="nameplate">Digital Health Pulse</h1>
-      <p class="vol-note" id="vol-note"></p>
+      <div class="vol-note" id="vol-note"><span class="vol-note-kicker" id="vol-note-kicker"></span><span id="vol-note-text"></span></div>
       <p class="hero-desc">Tracking the startups building technology for healthcare, from AI diagnostics to tech-driven drug discovery, with analyst commentary on positioning, differentiation and strategic risk.</p>
       <div class="hero-actions">
         <a href="newsletter.html" class="btn">Subscribe to the newsletter</a>
@@ -277,7 +278,9 @@ function setVolume(n){
   const note=document.getElementById('vol-note');
   const upd=(v&&v.updated)||(n==='all'&&volumes.length?volumes[volumes.length-1].updated:null);
   if(upd) document.getElementById('hero-updated').textContent=upd;
-  if(v && v.note){ note.textContent=v.note; note.classList.add('show'); } else { note.textContent=''; note.classList.remove('show'); }
+  // The blurb belongs to the volume being viewed; the label on top says which one.
+  const isLatest=v&&volumes.length&&v.number===volumes[volumes.length-1].number;
+  if(v && v.note){ document.getElementById('vol-note-kicker').textContent=`${isLatest?'This month':'In brief'} · Vol. ${v.number}, ${v.label}`; document.getElementById('vol-note-text').textContent=v.note; note.classList.add('show'); } else { note.classList.remove('show'); }
   try{ history.replaceState(null,'',n==='all'?'?vol=all':`?vol=${n}`); }catch(e){}
   document.querySelector('.sort-wrap select').value='default';
   buildFilters(); buildVolMenu(); updateStats(); renderCards(companies);
