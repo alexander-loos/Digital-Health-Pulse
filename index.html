@@ -192,7 +192,7 @@ function renderCards(data){
   const container = document.getElementById('cards-container');
   container.innerHTML = '';
   data.forEach((c,i)=>{
-    const row = document.createElement('div'); row.className='row';
+    const row = document.createElement('div'); row.className='row'; row.id='co-'+c.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
     row.innerHTML=`
       <div class="row-head cols" onclick="toggleCard(${i})">
         <div><div class="company-name">${c.name}</div><div class="company-url">${c.url}</div></div>
@@ -281,7 +281,7 @@ function setVolume(n){
   // The blurb belongs to the volume being viewed; the label on top says which one.
   const isLatest=v&&volumes.length&&v.number===volumes[volumes.length-1].number;
   if(v && v.note){ document.getElementById('vol-note-kicker').textContent=`${isLatest?'This month':'In brief'} · Vol. ${v.number}, ${v.label}`; document.getElementById('vol-note-text').textContent=v.note; note.classList.add('show'); } else { note.classList.remove('show'); }
-  try{ history.replaceState(null,'',n==='all'?'?vol=all':`?vol=${n}`); }catch(e){}
+  try{ history.replaceState(null,'',(n==='all'?'?vol=all':`?vol=${n}`)+location.hash); }catch(e){}
   document.querySelector('.sort-wrap select').value='default';
   buildFilters(); buildVolMenu(); updateStats(); renderCards(companies);
 }
@@ -294,7 +294,16 @@ fetch('companies.json').then(r=>r.json()).then(data=>{
   const q=new URLSearchParams(location.search).get('vol');
   const latest=volumes[volumes.length-1].number;
   setVolume(q==='all' ? 'all' : (volumes.some(v=>String(v.number)===q) ? Number(q) : latest));
+  openFromHash();
 });
+// Links from the Landscape map land here as index.html?vol=N#co-name: open that company's take.
+function openFromHash(){
+  const id=location.hash.slice(1); if(!id) return;
+  const row=document.getElementById(id); if(!row) return;
+  const i=[...document.querySelectorAll('#cards-container .row')].indexOf(row);
+  if(i>=0 && !document.getElementById('body-'+i).classList.contains('open')) toggleCard(i);
+  setTimeout(()=>row.scrollIntoView({behavior:'smooth',block:'start'}),400);
+}
 
 </script>
 </body>
