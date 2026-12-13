@@ -21,7 +21,7 @@
   .legend-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--t); border: 1.5px solid var(--c); flex-shrink: 0; }
   .chart-area { position: relative; width: 100%; height: 560px; overflow: hidden; }
   .bubble.tracked { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--navy); }
-  .tracked-dot { background: transparent; border: 2px solid var(--navy); box-shadow: 0 0 0 1.5px var(--paper) inset; }
+  .tracked-dot { background: transparent; border: 1px solid var(--rule); box-shadow: 0 0 0 1.5px var(--paper) inset; }
   .tooltip-cta { margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--navy); }
   .profile { display: none; margin: 1.5rem 0 0.5rem; max-width: 46em; }
   .profile.open { display: block; }
@@ -38,7 +38,7 @@
   .bubble-label { font-size: 11px; font-weight: 500; padding: 3px; pointer-events: none; font-family: var(--sans); }
   :root[data-theme="dark"] .bubble { background: color-mix(in srgb, var(--c) 45%, #141414); border-color: var(--t); color: var(--t); }
   :root[data-theme="dark"] .legend-dot { background: color-mix(in srgb, var(--c) 45%, #141414); border-color: var(--t); }
-  .tooltip { position: absolute; pointer-events: none; background: var(--paper); border: 1px solid var(--ink); border-top: 3px solid var(--navy); padding: 12px 14px; font-size: 13px; color: var(--ink); min-width: 210px; max-width: 250px; z-index: 10; display: none; }
+  .tooltip { position: absolute; pointer-events: none; background: var(--paper); border: 1px solid var(--ink); border-top: 1px solid var(--rule); padding: 12px 14px; font-size: 13px; color: var(--ink); min-width: 210px; max-width: 250px; z-index: 10; display: none; }
   .tooltip-name { font-family: var(--serif); font-size: 17px; font-weight: 600; margin-bottom: 4px; }
   .tooltip-row { display: flex; justify-content: space-between; gap: 12px; color: var(--ink-3); margin-top: 3px; }
   .tooltip-val { color: var(--ink); font-weight: 500; }
