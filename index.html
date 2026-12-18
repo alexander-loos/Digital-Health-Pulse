@@ -81,6 +81,25 @@
   }
   @media (prefers-reduced-motion: reduce) { .rung { animation: none; } }
 
+  /* Momentum score explainer */
+  .q-btn { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: 6px; border: 1px solid var(--rule-strong); border-radius: 50%; background: var(--paper); color: var(--ink-3); font: 600 11px/1 var(--sans); cursor: pointer; vertical-align: middle; padding: 0; }
+  .section-title .q-btn { width: 22px; height: 22px; font-size: 13px; vertical-align: 4px; }
+  .q-btn:hover, .q-btn:focus-visible { border-color: var(--navy); color: var(--navy); }
+  .how-link { font-size: 14px; color: var(--blue); background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; font-family: var(--sans); }
+  .explain { margin: auto; inset: 0; position: fixed; overflow-y: auto; width: min(640px, calc(100vw - 2rem)); max-height: calc(100vh - 3rem); border: 1px solid var(--rule-strong); border-top: 3px solid var(--navy); background: var(--paper); color: var(--ink); padding: 0; }
+  .explain::backdrop { background: rgba(15,27,51,.35); }
+  .explain-in { padding: 1.6rem 1.75rem 1.75rem; }
+  .explain-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem; }
+  .explain h2 { font-family: var(--serif); font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
+  .explain h3 { font-family: var(--serif); font-size: 17px; font-weight: 600; margin: 1.4rem 0 0.35rem; color: var(--navy); }
+  .explain p { font-size: 15px; line-height: 1.65; color: var(--ink-2); margin-bottom: 0.6rem; }
+  .explain-lede { font-family: var(--serif); font-size: 18px !important; color: var(--ink) !important; }
+  .pts { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+  .pts li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 0.75rem; padding: 0.7rem 0; border-bottom: 1px solid var(--rule); font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+  .pts li:last-child { border-bottom: none; }
+  .pts b { font-family: var(--serif); font-size: 20px; color: var(--navy); font-weight: 600; line-height: 1.2; }
+  .pts strong { color: var(--ink); font-weight: 600; }
+  @media (max-width: 600px) { .pts li { grid-template-columns: 36px minmax(0, 1fr); } .explain-in { padding: 1.25rem; } .explain h2 { font-size: 22px; } }
   /* Momentum vs. capital quadrant */
   .quad-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 2.5rem; align-items: start; }
   .quad-lede { font-size: 15px; color: var(--ink-3); margin-bottom: 1.25rem; max-width: 40em; }
@@ -162,7 +181,7 @@
   <section class="hero">
     <div class="settle" style="--d:0.55s">
       <h1 class="nameplate">Digital Health Pulse</h1>
-      <p class="hero-desc">Tracking the startups building technology for healthcare, from AI diagnostics to tech-driven drug discovery, with analyst commentary on positioning, differentiation and strategic risk.</p>
+      <p class="hero-desc">Each month, five US health tech startups worth watching, each with a momentum score and a short take on whether the business actually holds up.</p>
       <div class="vol-note" id="vol-note"><span class="vol-note-kicker" id="vol-note-kicker"></span><span id="vol-note-text"></span></div>
       <div class="hero-actions">
         <a href="newsletter.html" class="btn">Subscribe to the newsletter</a>
@@ -175,15 +194,15 @@
   <div class="rule mid" style="--d:0.75s"></div>
   <div class="stats settle" style="--d:1s">
     <div class="stat"><div class="stat-num" id="stat-funding">$1.9B+</div><div class="stat-lbl">Total funding tracked</div></div>
-    <div class="stat"><div class="stat-num" id="stat-count">5</div><div class="stat-lbl">Companies profiled</div></div>
-    <div class="stat"><div class="stat-num" id="stat-sectors">5</div><div class="stat-lbl">Sub-sectors covered</div></div>
+    <div class="stat"><div class="stat-num" id="stat-count">20</div><div class="stat-lbl">Companies tracked</div></div>
+    <div class="stat"><div class="stat-num" id="stat-vols">4</div><div class="stat-lbl">Monthly volumes</div></div>
     <div class="stat"><div class="stat-num" id="stat-recent">Apr '26</div><div class="stat-lbl">Most recent entry</div></div>
   </div>
   <div class="rule" style="--d:0.9s"></div>
 
   <section class="section" id="quadrant">
     <div class="settle" style="--d:1.15s">
-    <h2 class="section-title">Momentum vs. capital</h2>
+    <h2 class="section-title">Momentum vs. capital<button class="q-btn" onclick="openExplain()" aria-label="How the momentum score works">?</button></h2>
     <p class="quad-lede">Each dot is one company from this volume, placed by its momentum score and how much it has raised in total. The shaded corner is the one to watch: real momentum on lean funding. Click a dot for the short take.</p>
     <div id="quad-body"></div>
     </div>
@@ -194,25 +213,49 @@
     <div class="settle" style="--d:1.2s">
     <div class="section-head">
       <h2 class="section-title">Tracker</h2>
+      <div style="display:flex;align-items:baseline;gap:1.5rem;flex-wrap:wrap"><button class="how-link" onclick="openExplain()">How the momentum score works</button>
       <label class="sort-wrap">Sort by
         <select onchange="sortBy(this.value)">
           <option value="default">Date added</option>
           <option value="score">Momentum</option>
           <option value="name">Name</option>
         </select>
-      </label>
+      </label></div>
     </div>
     <div class="table-header cols">
       <span>Company</span>
       <span>Sub-sector</span>
       <span>Latest funding</span>
       <span>Stage</span>
-      <span class="r">Momentum</span>
+      <span class="r">Momentum<button class="q-btn" onclick="openExplain()" aria-label="How the momentum score works">?</button></span>
       <span></span>
     </div>
     <div id="cards-container"></div>
     </div>
   </section>
+
+
+  <dialog class="explain" id="explain" aria-labelledby="explain-title">
+    <div class="explain-in">
+      <div class="explain-head"><h2 id="explain-title">How the momentum score works</h2><button class="tool-btn" onclick="closeExplain()">Close</button></div>
+      <p class="explain-lede">The momentum score is my read, out of 100, on how fast a company is proving its business works. A big round helps, but a company only scores high when investors keep betting on it and customers keep paying.</p>
+      <h3>Where the points come from</h3>
+      <ul class="pts">
+        <li><b>35</b><span><strong>Customers and revenue.</strong> Signed contracts with health systems or insurers, and revenue growth when the company shares it.</span></li>
+        <li><b>25</b><span><strong>Investors.</strong> How big the round is next to others at the same stage, and whether people who already own a piece put in more. Insiders doubling down is the strongest signal here, since they've seen the real numbers.</span></li>
+        <li><b>15</b><span><strong>Getting paid and getting cleared.</strong> Whether insurers or Medicare will pay for the product (that's reimbursement), and any FDA clearance the software needs before hospitals can use it.</span></li>
+        <li><b>15</b><span><strong>Big partners.</strong> A drugmaker licensing the technology or a major hospital system rolling it out everywhere. Cash paid upfront counts far more than large payments promised for later.</span></li>
+        <li><b>10</b><span><strong>Team.</strong> Hiring people who have already grown a health company or taken a product through the FDA.</span></li>
+      </ul>
+      <h3>What takes points away</h3>
+      <p>Up to 15 points come off for warning signs, like raising money at a lower price than last time (a down round) or a regulator questioning how the company bills.</p>
+      <h3>The ground rules</h3>
+      <p>Every point has to trace back to something public, such as a press release, an SEC filing or a trade publication. If I can't verify it, it scores zero. Each new company is also checked against the last 15 to 20 I've scored, so a 75 in March means the same thing as a 75 in November.</p>
+      <p>Drug discovery companies like Chai Discovery get the biotech version of the score, where lab results and FDA milestones replace customers and reimbursement, since those companies can go years without selling anything.</p>
+      <h3>How to read it</h3>
+      <p>A score of 70 or more puts a company in the top half of the quadrant. It measures how much a company has proven so far, not whether it will win, and private companies rarely publish revenue, so some strong businesses score lower than full data would give them. Vol. 1 (April 2026) used an older 5-point scale that was multiplied by 20 to fit, so treat those scores as rougher.</p>
+    </div>
+  </dialog>
 
   <footer class="site-foot">
     <div class="rule navy"></div>
@@ -264,7 +307,7 @@ function renderCards(data){
       </div>`;
     container.appendChild(row);
   });
-  document.getElementById('stat-count').textContent = companies.length;
+  
 }
 function toggleCard(i){
   const body=document.getElementById(`body-${i}`), btn=document.getElementById(`btn-${i}`);
@@ -284,6 +327,9 @@ function sortBy(val){
   else if(val==='name') copy.sort((a,b)=>a.name.localeCompare(b.name));
   renderCards(copy);
 }
+function openExplain(){ const d=document.getElementById('explain'); if(d.showModal) d.showModal(); else d.setAttribute('open',''); }
+function closeExplain(){ const d=document.getElementById('explain'); if(d.close) d.close(); else d.removeAttribute('open'); }
+document.getElementById('explain').addEventListener('click',e=>{ if(e.target.id==='explain') closeExplain(); });
 // Helix: 34 rungs, each starting its spin a little later so together they twist
 function buildHelix(){
   const h=document.getElementById('helix'); if(!h) return;
@@ -340,10 +386,12 @@ function openRow(slug){
   row.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function updateStats(){
-  const recent=companies.map(c=>c.added).filter(Boolean).map(d=>new Date(d)).sort((a,b)=>b-a)[0];
+  const recent=allCompanies.map(c=>c.added).filter(Boolean).map(d=>new Date(d)).sort((a,b)=>b-a)[0];
   if(recent) document.getElementById('stat-recent').textContent=recent.toLocaleDateString('en-US',{month:'short'})+" '"+String(recent.getFullYear()).slice(2);
-  document.getElementById('stat-funding').textContent=fmtMoney(companies.reduce((t,c)=>t+parseMoney(c.totalRaised),0))+'+';
-  document.getElementById('stat-sectors').textContent=new Set(companies.map(c=>c.sector)).size;
+  // The stat strip always counts everything tracked so far, whichever volume is open.
+  document.getElementById('stat-funding').textContent=fmtMoney(allCompanies.reduce((t,c)=>t+parseMoney(c.totalRaised),0))+'+';
+  document.getElementById('stat-count').textContent=allCompanies.length;
+  document.getElementById('stat-vols').textContent=volumes.length;
 }
 function volLabel(v){ return v ? `Vol. ${v.number}, ${v.label}` : 'All volumes'; }
 function buildVolMenu(){
