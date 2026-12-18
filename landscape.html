@@ -86,14 +86,14 @@
 <main class="wrap">
   <section class="page-head settle" style="--d:0.45s">
     <h1 class="page-title">The Digital Health Landscape</h1>
-    <p class="page-desc">A visual map of where venture capital has flowed across the digital health ecosystem from 2021 to 2026, tracking more than 50 companies across nine sub-sectors by when they raised and how much.</p>
-    <p class="page-meta"><strong>55</strong> companies mapped, <strong>9</strong> sub-sectors, updated <strong>November 30, 2026</strong></p>
+    <p class="page-desc">A visual map of where venture capital has flowed across the digital health ecosystem from 2021 to 2026, tracking more than 40 privately held, US-based companies across nine sub-sectors by when they raised and how much.</p>
+    <p class="page-meta"><strong>44</strong> companies mapped, <strong>9</strong> sub-sectors, updated <strong>November 30, 2026</strong></p>
   </section>
 
   <section class="section" style="margin-top:0.5rem">
     <div class="rule navy" style="--d:0.65s"></div>
     <h2 class="section-title">US digital health VC landscape, 2021 to 2026</h2>
-    <p class="viz-desc">Each bubble is a funded digital health company, placed in the year of its round. The higher and bigger the bubble, the more total capital the company has raised, and color marks the sub-sector. The numbered markers point to my notes on each year, listed under the chart. Hover any bubble for the company's mission and latest round.</p>
+    <p class="viz-desc">Each bubble is a US-based digital health company that was private when it raised, placed in the year of its round. The higher and bigger the bubble, the more total capital the company has raised, and color marks the sub-sector. The numbered markers point to my notes on each year, listed under the chart. Hover any bubble for the company's mission and latest round.</p>
     <div class="controls">
       <div class="year-btns">
         <button class="yr-btn active" onclick="setYear('all',this)">All years</button>
@@ -123,7 +123,7 @@
     <div class="rule navy"></div>
     <div class="foot-inner">
       <div class="footer-name">Digital Health Pulse</div>
-      <p class="footer-note">Funding data sourced from Crunchbase, PitchBook and public press releases. Updated each issue.</p>
+      <p class="footer-note">Sourced from company press releases, Crunchbase and trade press. Updated each issue.</p>
     </div>
   </footer>
 </main>
@@ -132,7 +132,7 @@
 // Layout: year of the round runs left to right, total raised runs bottom to top (log scale).
 let sectors=[],companies=[],insights={},annotations=[],tracked={},volumes=[];
 let activeYear='all',bubbleEls={},markEls={},pos={};
-const yTicks=[25,50,100,250,500,1000];
+const yTicks=[25,50,100,250,500,1000,2500];
 function sMeta(id){return sectors.find(s=>s.id===id)||{color:'#3F4652',text:'#E2E3E5',label:id};}
 let K=1; // shrinks bubbles on narrow screens
 function bSize(f){const mn=30*K,mx=74*K,mf=25,xf=1100;return mn+Math.pow(Math.max(0,(f-mf)/(xf-mf)),0.55)*(mx-mn);}
@@ -141,7 +141,7 @@ function slug(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-
 function chartH(){return document.getElementById('chart-area').offsetHeight||560;}
 function dims(){const area=document.getElementById('chart-area');return {W:area.offsetWidth||900,H:chartH(),P:{t:30,r:16,b:40,l:56}};}
 function years(){return [...new Set(companies.map(c=>c.year))].sort();}
-function yScale(v,d){const lo=Math.log(20),hi=Math.log(1400);return d.P.t+(1-(Math.log(v)-lo)/(hi-lo))*(d.H-d.P.t-d.P.b);}
+function yScale(v,d){const lo=Math.log(20),hi=Math.log(3000);return d.P.t+(1-(Math.log(v)-lo)/(hi-lo))*(d.H-d.P.t-d.P.b);}
 // Place bubbles: x starts at the middle of its year column, y is fixed by funding,
 // then overlapping bubbles get pushed apart (mostly sideways) and kept inside their column.
 function layout(d){

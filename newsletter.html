@@ -26,19 +26,11 @@
   .issue-sec:last-child { border-bottom: none; }
   .issue-sec h4 { font-family: var(--serif); font-size: 16px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
   .issue-text { font-family: var(--serif); font-size: 15px; color: var(--ink-2); line-height: 1.6; }
-  .tickers { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 4px; }
-  .tickers td { padding: 5px 0; border-bottom: 1px solid var(--rule); }
-  .tickers tr:last-child td { border-bottom: none; }
-  .tickers td:last-child { text-align: right; font-weight: 600; }
-  .up { color: var(--up); } .down { color: var(--down); }
-  .locked { position: relative; }
-  .locked-inner { filter: blur(3px); opacity: 0.45; pointer-events: none; user-select: none; }
-  .locked-cta { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
-  .locked-cta p { font-family: var(--serif); font-size: 17px; font-weight: 600; background: var(--paper-2); padding: 2px 10px; }
 
   .closing { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: end; padding-top: 1rem; }
   .closing-title { font-family: var(--serif); font-size: 32px; font-weight: 600; letter-spacing: -0.015em; margin-bottom: 0.5rem; }
   .closing-desc { font-size: 15px; color: var(--ink-2); max-width: 34em; }
+  .stat-word { font-size: 26px; line-height: 1.15; padding-top: 0.5rem; }
   @media (max-width: 860px) { .content { grid-template-columns: 1fr; gap: 3rem; } .closing { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -66,10 +58,10 @@
 <main class="wrap">
   <section class="page-head settle" style="--d:0.45s">
     <h1 class="page-title">The Digital Health Pulse Newsletter</h1>
-    <p class="page-desc">Every two weeks, a tight briefing on what's moving in digital health and life sciences: funding rounds, market shifts, regulatory signals and tickers worth watching. Written for people who want the signal without the noise.</p>
+    <p class="page-desc">A monthly briefing on the health tech startups worth watching, launching in early 2027. Each issue covers the companies added to the tracker that month, the funding number that explains the market, and one policy change that matters for the people building in this space.</p>
     <div class="sub-actions">
       <a href="https://digitalhealthpulse.beehiiv.com/" class="btn" target="_blank" rel="noopener">Subscribe free</a>
-      <span class="sub-note">Free. No spam. Unsubscribe anytime.</span>
+      <span class="sub-note">Free. Sign up now and the first issue lands in early 2027.</span>
     </div>
   </section>
   <div class="rule mid" style="--d:0.6s"></div>
@@ -79,47 +71,26 @@
       <div class="rule navy"></div>
       <h2 class="section-title">What's inside each issue</h2>
       <div class="rule thin"></div>
-      <div class="what-item"><div class="what-num">1</div><div><div class="what-title">Market pulse</div><div class="what-desc">Three notable funding rounds from the past two weeks, with a paragraph on what each deal signals about where capital is flowing.</div></div></div>
-      <div class="what-item"><div class="what-num">2</div><div><div class="what-title">Ticker watch</div><div class="what-desc">A snapshot of publicly traded digital health and life science stocks worth paying attention to, with brief context on why they moved.</div></div></div>
-      <div class="what-item"><div class="what-num">3</div><div><div class="what-title">Policy &amp; geopolitics</div><div class="what-desc">One regulatory development, FDA ruling or geopolitical shift affecting healthcare markets, and what it means for the companies building in this space.</div></div></div>
-      <div class="what-item"><div class="what-num">4</div><div><div class="what-title">Deep signal</div><div class="what-desc">One paragraph on a trend, pattern or inflection point in digital health that deserves more attention than it's getting.</div></div></div>
-      <div class="what-item"><div class="what-num">5</div><div><div class="what-title">Exit or graveyard</div><div class="what-desc">One company that raised, exited or shut down, with a brief note on what it tells us about the market.</div></div></div>
+      <div class="what-item"><div class="what-num">1</div><div><div class="what-title">This month's five</div><div class="what-desc">The companies added to the tracker, each with its momentum score and a short take on whether the business holds up.</div></div></div>
+      <div class="what-item"><div class="what-num">2</div><div><div class="what-title">Market pulse</div><div class="what-desc">The one funding number that best explains the month, and what it says about where capital is going.</div></div></div>
+      <div class="what-item"><div class="what-num">3</div><div><div class="what-title">Policy signal</div><div class="what-desc">One FDA, CMS or reimbursement change and what it means for the companies building in this space.</div></div></div>
+      <div class="what-item"><div class="what-num">4</div><div><div class="what-title">Deep signal</div><div class="what-desc">One paragraph on a pattern that deserves more attention than it's getting.</div></div></div>
+      <div class="what-item"><div class="what-num">5</div><div><div class="what-title">Exit or graveyard</div><div class="what-desc">One company that sold, went public or shut down, and what it tells us about the market.</div></div></div>
     </section>
 
     <section>
       <div class="rule navy"></div>
-      <h2 class="section-title">Sample issue</h2>
+      <h2 class="section-title">First issue</h2>
       <div class="issue">
-        <div class="issue-head"><span class="issue-title">Issue No. 1</span><span class="issue-date">April 12, 2026</span></div>
+        <div class="issue-head"><span class="issue-title">Issue No. 1</span><span class="issue-date">Early 2027</span></div>
         <div class="rule mid"></div>
         <div class="issue-sec">
-          <h4>Market pulse</h4>
-          <p class="issue-text">Anterior closed a $40M round this week, notable not for the size but for the timing. Payer AI is hitting an inflection point where ROI is measurable enough to justify enterprise contracts...</p>
+          <h4>What it will cover</h4>
+          <p class="issue-text">The first issue recaps the tracker's newest volume: the five companies added that month, how they scored, and which one looks strongest for the money it has raised.</p>
         </div>
         <div class="issue-sec">
-          <h4>Ticker watch</h4>
-          <table class="tickers">
-            <tr><td>TDOC</td><td class="down">&minus;2.4%</td></tr>
-            <tr><td>TMPST</td><td class="up">+5.1%</td></tr>
-            <tr><td>OURA</td><td class="up">+1.8%</td></tr>
-            <tr><td>HCA</td><td class="down">&minus;0.9%</td></tr>
-          </table>
-        </div>
-        <div class="locked">
-          <div class="locked-inner" aria-hidden="true">
-            <div class="issue-sec">
-              <h4>Policy &amp; geopolitics</h4>
-              <p class="issue-text">The CMS final rule on prior authorization timelines published this week has more teeth than most expected. Payers now have 72 hours for urgent requests and seven days for standard ones, a timeline that makes Anterior and Cohere's platforms not just useful but operationally necessary...</p>
-            </div>
-            <div class="issue-sec">
-              <h4>Deep signal</h4>
-              <p class="issue-text">The real story in GLP-1 isn't the drugs. It's the data layer being built on top of them. Every telehealth platform prescribing semaglutide is accumulating longitudinal weight, metabolic and behavioral data at a scale that no clinical trial has ever captured...</p>
-            </div>
-          </div>
-          <div class="locked-cta">
-            <p>Subscribe to read the full issue</p>
-            <a href="https://digitalhealthpulse.beehiiv.com/" class="btn" target="_blank" rel="noopener">Subscribe free</a>
-          </div>
+          <h4>Until then</h4>
+          <p class="issue-text">Every past volume is already on the <a class="text-link" href="index.html">Tracker</a>, and the <a class="text-link" href="landscape.html">Landscape</a> maps where health tech funding has gone since 2021.</p>
         </div>
       </div>
     </section>
@@ -130,10 +101,10 @@
     <h2 class="section-title">By the numbers</h2>
     <div class="rule mid"></div>
     <div class="stats">
-      <div class="stat"><div class="stat-num">2x</div><div class="stat-lbl">Issues per month</div></div>
+      <div class="stat"><div class="stat-num">1</div><div class="stat-lbl">Issue per month</div></div>
       <div class="stat"><div class="stat-num">&lt;500</div><div class="stat-lbl">Words per issue</div></div>
       <div class="stat"><div class="stat-num">5</div><div class="stat-lbl">Sections every issue</div></div>
-      <div class="stat"><div class="stat-num">0</div><div class="stat-lbl">Ads, ever</div></div>
+      <div class="stat"><div class="stat-num stat-word">Early 2027</div><div class="stat-lbl">First issue</div></div>
     </div>
     <div class="rule"></div>
   </section>
@@ -143,7 +114,7 @@
     <div class="closing">
       <div>
         <h2 class="closing-title">Stay ahead of the curve</h2>
-        <p class="closing-desc">Digital health moves fast. Every two weeks, get the most important signals distilled into under five minutes of reading.</p>
+        <p class="closing-desc">Once a month, the startups and signals worth knowing, in under five minutes of reading. The first issue goes out in early 2027.</p>
       </div>
       <div class="sub-actions" style="margin-top:0">
         <a href="https://digitalhealthpulse.beehiiv.com/" class="btn" target="_blank" rel="noopener">Subscribe free</a>
@@ -155,7 +126,7 @@
     <div class="rule navy"></div>
     <div class="foot-inner">
       <div class="footer-name">Digital Health Pulse</div>
-      <p class="footer-note">Published bi-weekly. Funding data sourced from Crunchbase, PitchBook and public press releases.</p>
+      <p class="footer-note">Sourced from company press releases, Crunchbase and trade press. Newsletter launching early 2027.</p>
     </div>
   </footer>
 </main>

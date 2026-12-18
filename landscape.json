@@ -67,16 +67,6 @@
       "note": "A vertically integrated D2C telehealth platform covering men's health, women's health, and weight management, including GLP-1 weight loss prescriptions."
     },
     {
-      "name": "Hims & Hers",
-      "sector": "telehealth",
-      "funding": 400,
-      "stage": "Public",
-      "x": 86,
-      "y": 58,
-      "year": "2021",
-      "note": "A publicly traded D2C telehealth company offering treatments for sexual health, hair loss, mental health, and weight management. Competes directly with Ro in the GLP-1 weight loss market."
-    },
-    {
       "name": "Whoop",
       "sector": "wearables",
       "funding": 400,
@@ -105,26 +95,6 @@
       "y": 54,
       "year": "2021",
       "note": "A behavioral health platform designed for children and teenagers, delivered through employer benefits. Provides therapy, coaching, and psychiatry for families navigating youth mental health challenges."
-    },
-    {
-      "name": "Nuvation Bio",
-      "sector": "drug-disc",
-      "funding": 275,
-      "stage": "Series B",
-      "x": 28,
-      "y": 52,
-      "year": "2021",
-      "note": "An oncology-focused biotech using AI to identify and validate novel cancer drug targets. Focuses on multi-targeted therapies to overcome drug resistance mechanisms that limit existing treatments."
-    },
-    {
-      "name": "Verve Therapeutics",
-      "sector": "drug-disc",
-      "funding": 220,
-      "stage": "Series C",
-      "x": 24,
-      "y": 48,
-      "year": "2021",
-      "note": "A cardiovascular gene editing company developing single-course treatments that permanently lower LDL cholesterol. Uses base editing technology pioneered at the Broad Institute to address hereditary heart disease."
     },
     {
       "name": "Transcarent",
@@ -177,16 +147,6 @@
       "note": "An ambient AI documentation platform that converts patient-clinician conversations into structured clinical notes in real time. Reached a $5.3B valuation after a $300M Series E, with enterprise deployments across major US health systems."
     },
     {
-      "name": "Isomorphic Labs",
-      "sector": "drug-disc",
-      "funding": 600,
-      "stage": "Series A",
-      "x": 34,
-      "y": 76,
-      "year": "2025",
-      "note": "A Google-spun-out AI drug discovery company building on AlphaFold technology to design novel therapeutics from structure prediction. Raised $600M in its first external round led by Thrive Capital."
-    },
-    {
       "name": "Lila Sciences",
       "sector": "drug-disc",
       "funding": 550,
@@ -235,16 +195,6 @@
       "y": 55,
       "year": "2023",
       "note": "A digital chronic disease management platform focused on diabetes prevention, hypertension, and musculoskeletal health. Filed for IPO in 2025 after achieving sustainable revenue growth across employer and health plan channels."
-    },
-    {
-      "name": "Aidoc",
-      "sector": "ai-diag",
-      "funding": 250,
-      "stage": "Series D",
-      "x": 63,
-      "y": 66,
-      "year": "2022",
-      "note": "A radiology AI platform with 23 FDA clearances covering stroke, pulmonary embolism, and incidental findings detection. Deployed across 1,000+ health systems and integrated directly into existing radiology workflows."
     },
     {
       "name": "Spring Health",
@@ -317,26 +267,6 @@
       "note": "A digital physical therapy platform combining AI motion technology with licensed therapists for MSK rehabilitation. Valued at $2B and serving employers and health plans across the US and Europe."
     },
     {
-      "name": "Insilico Medicine",
-      "sector": "drug-disc",
-      "funding": 400,
-      "stage": "Series D",
-      "x": 44,
-      "y": 72,
-      "year": "2023",
-      "note": "An end-to-end AI drug discovery company with the first AI-designed drug to enter Phase II clinical trials. Uses generative AI across target identification, molecule design, and preclinical validation."
-    },
-    {
-      "name": "BioAge Labs",
-      "sector": "drug-disc",
-      "funding": 310,
-      "stage": "Series D",
-      "x": 36,
-      "y": 60,
-      "year": "2024",
-      "note": "A drug discovery company using metabolomics and longitudinal human data to identify aging-related drug targets. Focuses on the biology of healthspan extension rather than individual disease indication."
-    },
-    {
       "name": "Tempus AI",
       "sector": "ai-diag",
       "funding": 1100,
@@ -367,26 +297,6 @@
       "note": "An AI voice assistant for clinical documentation that integrates directly into EHR workflows. Reduces physician documentation time significantly and has expanded from primary care into specialty medicine."
     },
     {
-      "name": "Neko Health",
-      "sector": "wearables",
-      "funding": 1000,
-      "stage": "Series C",
-      "x": 70,
-      "y": 90,
-      "year": "2026",
-      "note": "A preventive health company offering radiation-free full-body scans, co-founded by Daniel Ek. Raised a $700M Series C co-led by Lightspeed in July 2026 and plans a New York clinic."
-    },
-    {
-      "name": "Oura",
-      "sector": "wearables",
-      "funding": 484,
-      "stage": "Series D",
-      "x": 74,
-      "y": 82,
-      "year": "2022",
-      "note": "A smart ring platform that tracks sleep, readiness, and health metrics for both consumer and clinical use cases. Valued at $5B with growing partnerships with health systems and insurers for population health monitoring."
-    },
-    {
       "name": "Lyra Health",
       "sector": "mental",
       "funding": 685,
@@ -395,16 +305,6 @@
       "y": 68,
       "year": "2022",
       "note": "An employer mental health benefits platform providing access to evidence-based therapy and coaching through a curated provider network. One of the most capitalized mental health companies with a peak $5.58B valuation."
-    },
-    {
-      "name": "Recursion",
-      "sector": "drug-disc",
-      "funding": 800,
-      "stage": "Series E",
-      "x": 70,
-      "y": 70,
-      "year": "2022",
-      "note": "A clinical-stage biopharma company using high-throughput biology and machine learning to decode disease biology at scale. One of the most prominent AI drug discovery companies with multiple programs in clinical development."
     },
     {
       "name": "Headway",
@@ -455,16 +355,6 @@
       "y": 56,
       "year": "2024",
       "note": "A real-world evidence platform that turns de-identified patient records into on-demand observational studies. Raised a $33M Series B led by Valtruis in May 2024, with pharma and distributor backers."
-    },
-    {
-      "name": "Nabla",
-      "sector": "ai-diag",
-      "funding": 120,
-      "stage": "Series C",
-      "x": 36,
-      "y": 88,
-      "year": "2025",
-      "note": "An ambient AI documentation company, founded in Paris, that writes clinical notes from doctor and patient conversations. Raised a $70M Series C led by HV Capital in June 2025 and is used by more than 85,000 clinicians."
     },
     {
       "name": "Assort Health",
@@ -608,13 +498,13 @@
     }
   ],
   "insights": {
-    "2021": "2021 was the apex of pandemic-era digital health exuberance. Capital flooded into <strong>telehealth, consumer wearables, and D2C health platforms</strong> as remote care became normalized and investors extrapolated pandemic-era engagement permanently forward. Ro, Hims & Hers, and Whoop led a cohort defined by consumer scale and brand-driven growth. In parallel, oncology AI and gene editing attracted early deep-tech capital, a quieter signal that proved far more durable than the consumer wave.",
-    "2022": "2022 brought the broadest funding environment in digital health history, with large rounds distributed across nearly every sub-sector simultaneously. <strong>Tempus AI, Lyra Health, Recursion, and Oura</strong> each raised at valuations that reflected peak market optimism. The vintage is notable for its breadth and its casualties. Forward Health and Pear Therapeutics both raised significant capital in this cohort before shutting down, illustrating the limits of scale without sustainable business models.",
+    "2021": "2021 was peak pandemic telehealth. Investors assumed lockdown habits would stick, and the biggest checks went to <strong>consumer brands like Ro and Whoop</strong> that were selling straight to patients. Much of that bet aged badly once people went back to in-person care.",
+    "2022": "Money was still easy in 2022, and it spread across almost every corner of digital health. <strong>Tempus AI, Lyra Health and Clarify Health</strong> all raised at prices that assumed the boom would keep going. Big names from the same era, like Forward Health and Pear Therapeutics, later shut down, a reminder that size is not the same as a working business.",
     "2023": "2023 was a year of consolidation and flight to quality as the broader tech downturn compressed multiples and forced discipline. <strong>Hinge Health, Omada, and Tempus AI</strong> secured late-stage rounds signaling IPO readiness, while mental health and chronic disease management emerged as durable employer benefit categories. AI documentation began its quiet ascent, as Ambience and Commure both raised in 2023, planting the seeds for the ambient AI wave that would define 2025.",
     "2024": "2024 was the year ambient clinical AI crossed from pilot to production. <strong>Abridge, Ambience, and Suki</strong> collectively raised over $800M as health systems moved decisively to enterprise contracts. Care navigation saw its defining consolidation moment with Transcarent's $621M merger with Accolade. Payer AI also matured, with Anterior and Cohere Health closing meaningful rounds on demonstrated ROI rather than promise.",
-    "2025": "2025 was defined by two macro forces: the <strong>AI drug discovery supercycle</strong> and the maturation of clinical AI infrastructure. Isomorphic Labs and Lila Sciences alone absorbed over $1.1B, signaling that deep-tech life science AI has entered a new capital intensity regime. On the care delivery side, Abridge's $5.3B valuation and Hinge Health's IPO filing marked the arrival of digital health's second generation of public-market-ready companies.",
+    "2025": "2025 split in two. On the clinical side, <strong>Abridge</strong> raised $550 million as AI scribes went from pilots to standard equipment at big health systems. On the research side, <strong>Lila Sciences</strong> showed how much capital US investors will now put behind AI for drug discovery before any product reaches a patient.",
     "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient. Since August, the agent story has moved from the front desk into the back office. Forus raised at a $3 billion valuation to clear insurance paperwork for specialty drugs, while smaller companies like <strong>Vitalize and Midstream Health</strong> sell AI that fixes hospital staffing and finance. Value-based care came back into favor too, as Thyme Care and Cityblock raised more than $240 million between them on the strength of profits and revenue growth.",
-    "all": "Across the full dataset, capital concentration in digital health has undergone a meaningful structural shift since 2021. Early broad-market enthusiasm, characterized by large rounds into telehealth platforms and consumer wearables, has given way to targeted infrastructure-layer bets. <strong>AI-native clinical tools, ambient documentation, and payer workflow automation</strong> are absorbing the largest share of late-stage conviction capital heading into 2026. The companies commanding the highest valuations today are no longer platform plays; they are deeply integrated workflow tools with measurable ROI."
+    "all": "The money moved from apps that patients download to software that hospitals and insurers run on, and the companies raising most easily now can show a customer saving real money. The question I keep asking is which of today's AI agent companies still look like that once the easy pilots are behind them."
   },
   "annotations": [
     {
