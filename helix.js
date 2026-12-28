@@ -5,7 +5,7 @@
 (function () {
   var S = {                        // settings that are safe to tweak
     growSeconds: 3.4,              // how long the helix takes to grow in
-    turnSeconds: 26,               // one full turn once it is grown
+    turnSeconds: 13,               // one full turn once it is grown
     tilt: [-1, 1.12, -0.95],       // direction it grows: left, up, away from the viewer
     pitch: 3.6, offset: 135, pairsPerTurn: 10.5
   };
