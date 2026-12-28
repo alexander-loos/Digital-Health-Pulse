@@ -5,7 +5,7 @@
   try { if (localStorage.getItem('dhpTheme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch(e) {}
 })();
 
-// 2. First visit of the session: play the entrance (rules draw, helix spirals in).
+// 2. First visit of the session: play the entrance (rules draw, text settles).
 (function(){
   try {
     if (!sessionStorage.getItem('dhpIntroSeen')) {
