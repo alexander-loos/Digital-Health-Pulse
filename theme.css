@@ -73,6 +73,9 @@ a { color: inherit; }
 .btn:hover { background: var(--ink); }
 .text-link { color: var(--blue); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .text-link:hover { text-decoration-thickness: 2px; }
+/* A number with a source behind it: dotted underline, opens the original page */
+.src { color: inherit; text-decoration: underline dotted; text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.src:hover, .src:focus-visible { color: var(--blue); text-decoration-style: solid; }
 
 /* Stat strip */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); }
