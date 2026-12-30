@@ -31,14 +31,13 @@
   .hero-actions { display: flex; align-items: baseline; gap: 2rem; flex-wrap: wrap; }
   .hero-meta { font-size: 14px; color: var(--ink-3); }
   .hero-meta strong { color: var(--ink); font-weight: 500; }
-  .helix { width: 100%; height: 520px; display: flex; flex-direction: column; justify-content: space-between; align-items: center; perspective: 900px; }
-  .rung { width: 62%; transform-style: preserve-3d; animation: spin 7s linear infinite; }
-  .rung-in { display: flex; align-items: center; transform-origin: center; }
-  .rung-in i { flex: 1; height: 5px; border-radius: 3px; background: var(--rule-strong); }
-  .rung-in b { width: 13px; height: 13px; border-radius: 50%; flex: none; }
-  .rung-in b:first-child { background: var(--purple); }
-  .rung-in b:last-child { background: var(--blue); }
-  @keyframes spin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+  /* The 3D helix (helix.js) fills the right side of the hero and runs off the edge of the page.
+     --tip-x, --tip-y: where its far end sits. --tip-size: how wide it is there, in pixels. */
+  .hero { position: relative; }
+  .hero > .settle { position: relative; z-index: 1; }
+  .helix { position: absolute; z-index: 0; top: 0; bottom: 0; right: calc(50% - 50vw); left: calc(100% - 500px); pointer-events: none; --tip-x: 128; --tip-y: 92; --tip-size: 138; }
+  .helix canvas { display: block; width: 100%; height: 100%; }
+  .helix-static { background: url(helix-still.webp) left top / auto 100% no-repeat; }
 
   /* Tracker table */
   .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; flex-wrap: wrap; }
@@ -71,15 +70,6 @@
   .take-text { font-family: var(--serif); font-size: 17px; line-height: 1.7; color: var(--ink-2); max-width: 38em; }
   .take-vol { font-size: 13px; color: var(--ink-3); margin-top: 1rem; }
   .row-body .facts { border-top: 1px solid var(--rule-strong); }
-
-  /* First visit: the helix coils in, rungs growing out one by one, then keeps spinning */
-  @media (prefers-reduced-motion: no-preference) {
-    .js-intro .helix { animation: coil 1.8s cubic-bezier(.2,.8,.2,1) 0.2s both; }
-    .js-intro .rung-in { animation: grow .7s cubic-bezier(.2,.8,.2,1) both; }
-    @keyframes coil { from { opacity: 0; transform: rotate(-30deg) scaleY(.35); } to { opacity: 1; transform: none; } }
-    @keyframes grow { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
-  }
-  @media (prefers-reduced-motion: reduce) { .rung { animation: none; } }
 
   /* Momentum score explainer */
   .q-btn { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-left: 6px; border: 1px solid var(--rule-strong); border-radius: 50%; background: var(--paper); color: var(--ink-3); font: 600 11px/1 var(--sans); cursor: pointer; vertical-align: middle; padding: 0; }
@@ -132,10 +122,11 @@
 
   @media (max-width: 960px) {
     .hero { grid-template-columns: 1fr 260px; }
+    .helix { left: calc(100% - 300px); --tip-x: 60; --tip-size: 88; }
   }
   @media (max-width: 860px) {
     .hero { grid-template-columns: 1fr 200px; gap: 1.5rem; }
-    .helix { height: 380px; }
+    .helix { left: calc(100% - 225px); --tip-x: 48; --tip-size: 70; }
     .quad-wrap { grid-template-columns: 1fr; }
     .quad-side { padding-top: 0; }
     .hero-desc { font-size: 18px; }
@@ -146,7 +137,7 @@
   }
   @media (max-width: 600px) {
     .hero { grid-template-columns: 1fr; padding-top: 1.5rem; }
-    .helix { order: -1; width: 70%; height: 300px; justify-self: center; margin-bottom: -0.5rem; }
+    .helix { position: relative; order: -1; left: auto; right: auto; top: auto; bottom: auto; width: 100vw; height: 300px; margin: -1.5rem calc(50% - 50vw) 0; --tip-x: 70; --tip-y: 50; --tip-size: 74; }
     .quad { height: 340px; }
     .dot-name { font-size: 12px; }
     .momentum .bar { display: none; }
@@ -330,17 +321,6 @@ function sortBy(val){
 function openExplain(){ const d=document.getElementById('explain'); if(d.showModal) d.showModal(); else d.setAttribute('open',''); }
 function closeExplain(){ const d=document.getElementById('explain'); if(d.close) d.close(); else d.removeAttribute('open'); }
 document.getElementById('explain').addEventListener('click',e=>{ if(e.target.id==='explain') closeExplain(); });
-// Helix: 34 rungs, each starting its spin a little later so together they twist
-function buildHelix(){
-  const h=document.getElementById('helix'); if(!h) return;
-  for(let i=0;i<34;i++){
-    const r=document.createElement('div'); r.className='rung'; r.style.animationDelay='-'+(i*0.21).toFixed(2)+'s';
-    r.innerHTML='<div class="rung-in" style="animation-delay:'+(0.5+i*0.04).toFixed(2)+'s"><b></b><i></i><b></b></div>';
-    h.appendChild(r);
-  }
-}
-buildHelix();
-
 // Quadrant: one volume's companies, momentum (0 to 100) against total raised (log scale, $10M to $2B)
 const Q_MIN=10, Q_MAX=2000, Q_SCORE_MID=70, Q_CASH_MID=200;
 const STAGE_COLOR={early:'var(--purple)',growth:'var(--blue)',late:'var(--navy)'};
@@ -445,5 +425,6 @@ function openFromHash(){
 }
 
 </script>
+<script src="helix.js"></script>
 </body>
 </html>
