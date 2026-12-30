@@ -211,7 +211,7 @@ function showProfile(name){
   const panel=document.getElementById('profile');
   panel.innerHTML=`<div class="rule navy"></div><div class="profile-head"><h3 class="profile-name">${t.name}</h3><button class="tool-btn" onclick="closeProfile()" aria-label="Close">Close</button></div>
     <p class="profile-meta">${t.sector}, ${t.stage}. Profiled in ${v?`Vol. ${v.number}, ${v.label}`:'the Tracker'}.</p>
-    <p class="profile-text">${t.short||''}</p>
+    <p class="profile-text">${dhpCite(t.short,t.sources)}</p>
     <a class="text-link" href="index.html?vol=${t.volume}#co-${slug(t.name)}">Read the full take in the Tracker</a>`;
   panel.classList.add('open');
   panel.scrollIntoView({behavior:'smooth',block:'nearest'});

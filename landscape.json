@@ -99,7 +99,7 @@
     {
       "name": "Transcarent",
       "sector": "care-nav",
-      "funding": 905,
+      "funding": 450,
       "stage": "Series D",
       "x": 72,
       "y": 78,
@@ -119,7 +119,7 @@
     {
       "name": "Clarify Health",
       "sector": "analytics",
-      "funding": 411,
+      "funding": 350,
       "stage": "Series D",
       "x": 60,
       "y": 50,
@@ -469,7 +469,7 @@
     {
       "name": "Thyme Care",
       "sector": "care-nav",
-      "funding": 222,
+      "funding": 400,
       "stage": "Series E",
       "x": 90,
       "y": 92,
@@ -511,7 +511,7 @@
       "n": 1,
       "year": "2021",
       "anchor": "Ro",
-      "text": "Peak telehealth. Ro raises past $1B riding the lockdown wave."
+      "text": "Peak telehealth. Ro raises $500 million riding the lockdown wave."
     },
     {
       "n": 2,

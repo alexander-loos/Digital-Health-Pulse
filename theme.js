@@ -39,3 +39,29 @@ document.addEventListener('DOMContentLoaded', function(){
     }).catch(function(){});
   }
 });
+
+// Source links: wraps the numbers listed in companies.json ("sources") in a dotted underline
+// that opens the page the number came from. Each number is linked once per block of text.
+function dhpEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function dhpCite(text, sources){
+  text = String(text || '');
+  var list = [];
+  (sources || []).forEach(function(s){ if (/^https:\/\//.test(s.url)) s.numbers.forEach(function(n){ list.push([n, s.url]); }); });
+  var hits = [];
+  list.sort(function(a, b){ return b[0].length - a[0].length; }).forEach(function(p){
+    var at = -1;
+    while ((at = text.indexOf(p[0], at + 1)) > -1) {
+      var end = at + p[0].length;
+      if (/\d/.test(text.charAt(end)) || /[\d$.,]/.test(text.charAt(at - 1)) || hits.some(function(h){ return at < h.end && end > h.at; })) continue;
+      hits.push({ at: at, end: end, url: p[1] }); break;
+    }
+  });
+  hits.sort(function(a, b){ return a.at - b.at; });
+  var out = '', pos = 0;
+  hits.forEach(function(h){
+    var site = h.url.split('/')[2].replace(/^www\./, '');
+    out += dhpEsc(text.slice(pos, h.at)) + '<a class="src" href="' + dhpEsc(h.url) + '" target="_blank" rel="noopener" title="Source: ' + dhpEsc(site) + '">' + dhpEsc(text.slice(h.at, h.end)) + '</a>';
+    pos = h.end;
+  });
+  return out + dhpEsc(text.slice(pos));
+}

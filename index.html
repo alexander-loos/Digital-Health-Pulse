@@ -283,14 +283,14 @@ function renderCards(data){
       <div class="row-body" id="body-${i}">
         <div>
           <h3 class="sub-title">Analyst take</h3>
-          <p class="take-text">${c.take}</p>
+          <p class="take-text">${dhpCite(c.take,c.sources)}</p>
           <p class="take-vol">${volText(c.volume)}</p>
         </div>
         <dl class="facts">
           <div class="fact"><dt>Sub-sector</dt><dd>${c.sector}</dd></div>
           <div class="fact"><dt>Stage</dt><dd>${c.stage}</dd></div>
-          <div class="fact"><dt>Latest round</dt><dd>${c.funding}, ${c.fundingDate}</dd></div>
-          <div class="fact"><dt>Total raised</dt><dd>${c.totalRaised}</dd></div>
+          <div class="fact"><dt>Latest round</dt><dd>${dhpCite(c.funding,c.sources)}, ${c.fundingDate}</dd></div>
+          <div class="fact"><dt>Total raised</dt><dd>${dhpCite(c.totalRaised,c.sources)}</dd></div>
           <div class="fact"><dt>Lead investor</dt><dd>${c.leadInvestor}</dd></div>
           <div class="fact"><dt>Business model</dt><dd>${c.model}</dd></div>
           <div class="fact"><dt>Momentum score</dt><dd>${scoreLabel(c.score)}</dd></div>
@@ -357,7 +357,7 @@ function pickDot(i,quiet){
   const c=companies[i]; if(!c) return;
   document.querySelectorAll('.dot').forEach((d,j)=>d.classList.toggle('sel',j===i));
   const slug=c.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  document.getElementById('quad-side').innerHTML=`<div class="quad-kicker">${quiet?'Most efficient this volume':'Selected'}</div><h3>${c.name}</h3><div class="quad-sec">${c.sector} &middot; ${c.stage} &middot; ${normScore(c.score)} / 100</div><p class="quad-short">${c.short||''}</p><a class="text-link" href="#co-${slug}" onclick="openRow('${slug}');return false;">Read the full take &rarr;</a>`;
+  document.getElementById('quad-side').innerHTML=`<div class="quad-kicker">${quiet?'Most efficient this volume':'Selected'}</div><h3>${c.name}</h3><div class="quad-sec">${c.sector} &middot; ${c.stage} &middot; ${normScore(c.score)} / 100</div><p class="quad-short">${dhpCite(c.short,c.sources)}</p><a class="text-link" href="#co-${slug}" onclick="openRow('${slug}');return false;">Read the full take &rarr;</a>`;
 }
 function openRow(slug){
   const row=document.getElementById('co-'+slug); if(!row) return;
@@ -399,7 +399,7 @@ function setVolume(n){
   if(upd) document.getElementById('hero-updated').textContent=upd;
   // The blurb belongs to the volume being viewed; the label on top says which one.
   const isLatest=v&&volumes.length&&v.number===volumes[volumes.length-1].number;
-  if(v && v.note){ document.getElementById('vol-note-kicker').textContent=`${isLatest?'This month':'In brief'} · Vol. ${v.number}, ${v.label}`; document.getElementById('vol-note-text').textContent=v.note; note.classList.add('show'); } else { note.classList.remove('show'); }
+  if(v && v.note){ document.getElementById('vol-note-kicker').textContent=`${isLatest?'This month':'In brief'} · Vol. ${v.number}, ${v.label}`; document.getElementById('vol-note-text').innerHTML=dhpCite(v.note,v.sources); note.classList.add('show'); } else { note.classList.remove('show'); }
   try{ history.replaceState(null,'',(n==='all'?'?vol=all':`?vol=${n}`)+location.hash); }catch(e){}
   document.querySelector('.sort-wrap select').value='default';
   buildVolMenu(); updateStats(); renderCards(companies); buildQuadrant();
