@@ -1,7 +1,7 @@
 {
     "meta": {
         "coverage": "US Health Tech",
-        "lastUpdated": "November 30, 2026",
+        "lastUpdated": "December 31, 2026",
         "volumes": [
             {
                 "number": 1,
@@ -36,6 +36,22 @@
                     {
                         "url": "https://www.fiercehealthcare.com/health-tech/cityblock-acquires-homeward-health-move-rural-healthcare-lands-116m-funding-round",
                         "numbers": ["$2.2 billion"]
+                    }
+                ]
+            },
+            {
+                "number": 5,
+                "label": "December 2026",
+                "updated": "December 31, 2026",
+                "note": "StartUp Health counted $38.9 billion raised for health innovation worldwide in 2026, and the US took $23.4 billion of it across 585 deals. Most of the money went to a small club, since rounds of $100 million or more were 9% of deals but 62% of dollars. December followed the same script, with the biggest US check going to Antidote Health at a $1.2 billion valuation. One level down, AI agents that make phone calls and fill out paperwork kept pulling in Series A and B money.",
+                "sources": [
+                    {
+                        "url": "https://media.startuphealth.com/p/follow-the-proof-2026-global-health-innovation-funding-report",
+                        "numbers": ["$38.9 billion", "$23.4 billion", "585 deals", "9%", "62%"]
+                    },
+                    {
+                        "url": "https://www.fiercehealthcare.com/finance/health-insurer-antidote-health-banks-200m-funding-round-hits-12b-valuation",
+                        "numbers": ["$1.2 billion"]
                     }
                 ]
             }
@@ -587,6 +603,125 @@
                 {
                     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/midstream-health-raises-20m-series-a-to-strengthen-the-financial-sustainability-of-americashealth-systems/",
                     "numbers": ["$100 million"]
+                }
+            ]
+        },
+        {
+            "name": "Ellipsis Health",
+            "url": "ellipsishealth.com",
+            "sector": "Healthcare AI Agents",
+            "tagClass": "tag-cyan",
+            "stage": "Series B",
+            "funding": "$70M",
+            "fundingDate": "Dec 2026",
+            "totalRaised": "Not disclosed",
+            "leadInvestor": "CVS Health Ventures and Salesforce",
+            "model": "B2B",
+            "score": 80,
+            "take": "Care managers are the nurses and social workers who phone patients between doctor visits to keep their care on track, and almost every health system is short on them. Ellipsis Health builds Sage, an AI care manager that makes those calls for patients juggling several health and life problems at once. CVS Health Ventures and Salesforce co-led a $70 million Series B, the round a startup raises once it has paying customers and needs to grow. One of the biggest insurers in the country is now an investor and also a customer through CVS Aetna, and Duke Health uses it too. Executives say the company grew 8X over the past 12 months, and in November it bought Kouper Health, another startup building AI agents for clinical work. The new money pushes Sage into post-discharge follow-up and chronic condition support, where a wrong call matters more than a missed reminder. I'm watching for published outcomes, because a friendly voice on the phone only counts if patients stay out of the hospital.",
+            "added": "December 31, 2026",
+            "volume": 5,
+            "short": "Ellipsis Health builds Sage, an AI care manager that phones patients between visits to keep their care on track. CVS Health Ventures and Salesforce co-led a $70 million Series B in December 2026, and CVS Aetna and Duke Health already use the product. Executives say the company grew 8X over the past 12 months. The next test is whether Sage can handle harder work like post-discharge follow-up and show patients actually do better.",
+            "sources": [
+                {
+                    "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+                    "numbers": ["$70M", "$70 million", "8X"]
+                }
+            ]
+        },
+        {
+            "name": "Antidote Health",
+            "url": "antidotehealth.com",
+            "sector": "Health Insurance Tech",
+            "tagClass": "tag-purple",
+            "stage": "Series B",
+            "funding": "$200M",
+            "fundingDate": "Dec 2026",
+            "totalRaised": "Not disclosed",
+            "leadInvestor": "Flint Capital",
+            "model": "B2C",
+            "score": 78,
+            "take": "Most health insurers treat a doctor's visit as a cost to keep down. Antidote Health sells Affordable Care Act plans, the coverage people buy on their own through the government marketplace, and nearly every plan comes with unlimited free virtual visits with Antidote's own primary care doctors. Flint Capital led a $200 million raise that mixes Series B equity with credit facilities, which is a fancy term for borrowed money, and the round values the company at $1.2 billion. Antidote reports over 400% new membership growth in 2025 and 8X revenue growth in 2026, and its lead investor says it has stayed cash-flow positive, which is unusual for a young insurer. The catch is scale and politics. It only sells in Arizona and Ohio today, with Georgia and Texas planned for 2027, and ACA enrollment rises and falls with decisions made in Washington. I'm watching how much of the $200 million is debt, since the company hasn't said.",
+            "added": "December 31, 2026",
+            "volume": 5,
+            "short": "Antidote Health sells Affordable Care Act insurance plans that come with unlimited free virtual visits with its own primary care doctors. Flint Capital led a $200 million mix of Series B equity and credit in December 2026, valuing the company at $1.2 billion. It reports 8X revenue growth in 2026 and says it has stayed cash-flow positive, though it only sells in Arizona and Ohio so far.",
+            "sources": [
+                {
+                    "url": "https://www.fiercehealthcare.com/finance/health-insurer-antidote-health-banks-200m-funding-round-hits-12b-valuation",
+                    "numbers": ["$200M", "$200 million", "$1.2 billion", "400%", "8X"]
+                }
+            ]
+        },
+        {
+            "name": "SuperDial",
+            "url": "superdial.com",
+            "sector": "Revenue Cycle Automation",
+            "tagClass": "tag-purple",
+            "stage": "Series B",
+            "funding": "$38.5M",
+            "fundingDate": "Dec 2026",
+            "totalRaised": "$50M+",
+            "leadInvestor": "N47",
+            "model": "B2B",
+            "score": 75,
+            "take": "Every day, billing staff at clinics sit on hold with insurance companies to ask simple things, like whether a claim got paid or a patient is still covered. SuperDial builds AI agents that make those calls for them. It raised $38.5 million in a Series B, with equity led by N47 plus venture debt from Customers Bank, bringing total funding to more than $50 million. Its agents have completed over 10 million payer calls (calls to insurers), and customers include Riverside Health and the billing outsourcer Omega Healthcare. The part I find most interesting is that roughly 20% of successful claim status calls in the last 30 days were agent-to-agent, meaning SuperDial's bot was talking to an insurer's bot. Those calls took about four minutes instead of 17 minutes or more with a human on the line. The risk is that insurers and providers eventually swap data directly and skip the phone call altogether, so I'm watching whether SuperDial becomes the pipe for that too.",
+            "added": "December 31, 2026",
+            "volume": 5,
+            "short": "SuperDial builds AI agents that call insurance companies for clinics to check claims and coverage, so billing staff don't sit on hold. It raised a $38.5 million Series B led by N47 in December 2026, bringing total funding to more than $50 million. Its agents have completed over 10 million payer calls, and about 20% of recent claim status calls were one bot talking to an insurer's bot.",
+            "sources": [
+                {
+                    "url": "https://www.fiercehealthcare.com/health-tech/superdial-secures-385m-advance-agent-agent-communication-between-providers-and-payers",
+                    "numbers": ["$38.5M", "$38.5 million", "$50M+", "more than $50 million", "10 million", "20%", "17 minutes"]
+                }
+            ]
+        },
+        {
+            "name": "Roger Healthcare",
+            "url": "rogerhealthcare.com",
+            "sector": "Healthcare AI Agents",
+            "tagClass": "tag-cyan",
+            "stage": "Series A",
+            "funding": "$30M",
+            "fundingDate": "Dec 2026",
+            "totalRaised": "$30M",
+            "leadInvestor": "M13",
+            "model": "B2B",
+            "score": 73,
+            "take": "Home health nurses often finish a full day of patient visits and then lose their evening to paperwork, because Medicare wants a long, detailed record for every visit. Roger Healthcare, a San Francisco startup founded in 2023, built AI that captures what happened during the visit and fills in the notes and forms inside the agency's record system, with the clinician reviewing before anything is final. M13 led the Series A. Roger has raised $30 million in total, made up of a $24.5 million Series A on top of a $5.5 million seed. The traction is strong for a company this young. It has processed more than 4 million home visits across over 350 agencies and reports 17X revenue growth since its seed round. One customer, New Day Healthcare, says its documentation time dropped by 75%. Bigger home health software vendors could build something similar, so I'm watching whether Roger's move into hospice and other care after a hospital stay keeps it ahead.",
+            "added": "December 31, 2026",
+            "volume": 5,
+            "short": "Roger Healthcare builds AI that writes up home health visits and fills in the paperwork, so nurses don't spend their evenings on forms. M13 led a $24.5 million Series A, announced in December 2026, bringing total funding to $30 million. It has processed more than 4 million home visits across over 350 agencies and reports 17X revenue growth since its seed round.",
+            "sources": [
+                {
+                    "url": "https://homehealthcarenews.com/2026/12/roger-healthcare-raises-30m-to-expand-home-health-ai-platform/",
+                    "numbers": ["$30M", "$30 million", "$24.5 million", "$5.5 million", "4 million", "350 agencies"]
+                },
+                {
+                    "url": "https://www.fiercehealthcare.com/finance/roger-healthcare-nabs-30m-series-backed-m13-home-health-ai-platform",
+                    "numbers": ["17X", "75%"]
+                }
+            ]
+        },
+        {
+            "name": "Blackbird Health",
+            "url": "blackbirdhealth.com",
+            "sector": "Mental Health Tech",
+            "tagClass": "tag-coral",
+            "stage": "Series B",
+            "funding": "$32M",
+            "fundingDate": "Dec 2026",
+            "totalRaised": "$55M",
+            "leadInvestor": "Questa Capital",
+            "model": "B2C",
+            "score": 68,
+            "take": "When a kid is struggling with attention or mood, families often get a quick diagnosis and very little plan for what comes next. Blackbird Health does in-depth evaluations for children and teens, then builds a personal care plan delivered online and in person, backed by its own clinical software. Questa Capital led a $32 million Series B, bringing total funding to $55 million. The strongest signal is insurance. Blackbird is in network with most major payers, meaning those insurers have agreed to cover its care, and the list includes UnitedHealthcare, Optum, Aetna and Cigna. Families can use the coverage they already have instead of paying cash, and that's a big deal in pediatric mental health. It has supported more than 25,000 patients across Pennsylvania, Virginia, Maryland and New Jersey. The weak spot is evidence, since the company hasn't published outcomes data, and in-person care is slow and expensive to grow state by state. I'm watching for results showing kids actually get better.",
+            "added": "December 31, 2026",
+            "volume": 5,
+            "short": "Blackbird Health gives children and teens in-depth mental health evaluations, then a personal care plan delivered online and in person. Questa Capital led a $32 million Series B in December 2026, bringing total funding to $55 million. It takes insurance from most major payers, including UnitedHealthcare and Aetna, and has supported more than 25,000 patients in four states. It has not published outcomes data yet.",
+            "sources": [
+                {
+                    "url": "https://www.fiercehealthcare.com/finance/blackbird-health-secures-32m-series-b-expand-precision-pediatric-mental-health-services",
+                    "numbers": ["$32M", "$32 million", "$55M", "$55 million", "25,000 patients"]
                 }
             ]
         }
