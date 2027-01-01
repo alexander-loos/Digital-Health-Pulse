@@ -9,8 +9,8 @@
       "method": "rss",
       "use_for": "Big health and biotech news, policy, FDA decisions. Many articles are paywalled (STAT+), so use headlines and summaries as signals, then confirm details elsewhere.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "not reached this run (automated fetch not approved in unattended run); try again next run"
+      "last_tested": "2027-01-01",
+      "status": "not fetched this run; Fierce Healthcare and trade roundups covered December rounds"
     },
     {
       "name": "Fierce Biotech",
@@ -18,8 +18,8 @@
       "method": "search",
       "use_for": "Large trends and comparisons between big players: pharma deals, layoffs, clinical readouts, AI drug discovery.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "works via the Fierce Biotech Fundraising Tracker '26 page (fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26)"
+      "last_tested": "2027-01-01",
+      "status": "not needed this run (December picks were all health tech, not biotech)"
     },
     {
       "name": "Fierce Healthcare",
@@ -27,8 +27,8 @@
       "method": "rss",
       "use_for": "Health tech side of Fierce: payers, providers, digital health companies, AI in care delivery.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "feed not reached this run; individual Fierce Healthcare articles load fine. Their Fundraising Tracker page stopped updating in mid-July"
+      "last_tested": "2027-01-01",
+      "status": "works via the Fierce Healthcare Fundraising Tracker '26 page (fiercehealthcare.com/health-tech/fierce-healthcare-fundraising-tracker-26), updated through Dec 28; individual articles load fine"
     },
     {
       "name": "a16z Bio + Health",
@@ -36,8 +36,8 @@
       "method": "page",
       "use_for": "New investments and theses from a top health tech VC. 'Investing in X' posts are early signals of who is getting funded.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "page not reached this run; individual announcement pages found through search do load"
+      "last_tested": "2027-01-01",
+      "status": "not fetched this run"
     },
     {
       "name": "Sequoia Stories",
@@ -45,8 +45,8 @@
       "method": "page",
       "use_for": "Portfolio announcements and founder profiles. Mostly non-health, so only keep healthcare items.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "not reached this run, and search turned up no healthcare posts"
+      "last_tested": "2027-01-01",
+      "status": "not fetched this run"
     },
     {
       "name": "Crunchbase News: Health, Wellness and Biotech",
@@ -54,8 +54,8 @@
       "method": "rss",
       "use_for": "Funding rounds with amounts, investors and valuations. The weekly 'biggest rounds' roundup is the best single place to find new companies.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "feed not reached this run; search found no usable Aug to Nov 2026 posts"
+      "last_tested": "2027-01-01",
+      "status": "not fetched this run; weekly roundups show up in search"
     },
     {
       "name": "PR Newswire: Health",
@@ -63,8 +63,8 @@
       "method": "rss",
       "use_for": "Company press releases announcing raises, launches and partnerships. Very noisy: only keep US health tech funding and product news.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "feed not reached this run; individual press releases reached through trade articles"
+      "last_tested": "2027-01-01",
+      "status": "individual release pages blocked this run (fetch not approved in unattended run); used trade coverage instead"
     },
     {
       "name": "Rock Health",
@@ -72,8 +72,8 @@
       "method": "search",
       "use_for": "The standard quarterly US digital health funding reports. Use for market-level numbers in the market take.",
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "works via web search (Q3 2026 report found through HIT Consultant and Rock Health newsletter)"
+      "last_tested": "2027-01-01",
+      "status": "no full-year 2026 report yet as of Dec 31; used StartUp Health's 2026 funding report (Dec 22) for the market note"
     },
     {
       "name": "Yahoo Finance",
@@ -89,8 +89,8 @@
         "WAY"
       ],
       "active": true,
-      "last_tested": "2026-12-01",
-      "status": "blocked this run (fetch not approved in unattended run); no prices pulled"
+      "last_tested": "2027-01-01",
+      "status": "not fetched this run; no prices pulled"
     }
   ]
 }

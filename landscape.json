@@ -64,7 +64,7 @@
       "x": 80,
       "y": 65,
       "year": "2021",
-      "note": "A vertically integrated D2C telehealth platform covering men's health, women's health, and weight management, including GLP-1 weight loss prescriptions."
+      "note": "A vertically integrated D2C telehealth platform covering men's health, women's health, and weight management, including GLP-1 weight loss prescriptions. In December 2026 it secured a financing commitment of up to $2B from General Catalyst's Customer Value Fund, paid out over time to fund marketing rather than handed over as cash up front."
     },
     {
       "name": "Whoop",
@@ -160,11 +160,11 @@
       "name": "Hinge Health",
       "sector": "telehealth",
       "funding": 800,
-      "stage": "Series E",
+      "stage": "Public (2025 IPO)",
       "x": 84,
       "y": 72,
       "year": "2023",
-      "note": "A digital musculoskeletal therapy platform offering employer-sponsored programs for back, joint, and chronic pain. Filed for IPO in 2025 and is considered one of the strongest digital health public market candidates."
+      "note": "A digital musculoskeletal therapy platform offering employer-sponsored programs for back, joint, and chronic pain. Went public on the NYSE in May 2025, one of the two deals that ended the digital health IPO dry spell."
     },
     {
       "name": "Maven Clinic",
@@ -190,11 +190,11 @@
       "name": "Omada Health",
       "sector": "telehealth",
       "funding": 500,
-      "stage": "Series E",
+      "stage": "Public (2025 IPO)",
       "x": 87,
       "y": 55,
       "year": "2023",
-      "note": "A digital chronic disease management platform focused on diabetes prevention, hypertension, and musculoskeletal health. Filed for IPO in 2025 after achieving sustainable revenue growth across employer and health plan channels."
+      "note": "A digital chronic disease management platform focused on diabetes prevention, hypertension, and musculoskeletal health. Went public on Nasdaq in June 2025 at $19 a share."
     },
     {
       "name": "Spring Health",
@@ -495,6 +495,56 @@
       "y": 62,
       "year": "2026",
       "note": "AI that finds pricing errors and underpayments in health system finances, used by CommonSpirit and Mount Sinai. Raised a $20M Series A led by Valtruis in October 2026."
+    },
+    {
+      "name": "Ellipsis Health",
+      "sector": "ai-agents",
+      "funding": 115,
+      "stage": "Series B",
+      "x": 30,
+      "y": 74,
+      "year": "2026",
+      "note": "AI care manager that phones patients between visits, used by CVS Aetna and Duke Health. Raised a $70M Series B co-led by CVS Health Ventures and Salesforce in December 2026, after a $45M round in 2025."
+    },
+    {
+      "name": "Antidote Health",
+      "sector": "insurance",
+      "funding": 222,
+      "stage": "Series B",
+      "x": 64,
+      "y": 78,
+      "year": "2026",
+      "note": "ACA health insurer whose plans come with free virtual primary care. Raised $200M in Series B equity and credit led by Flint Capital in December 2026 at a $1.2B valuation."
+    },
+    {
+      "name": "SuperDial",
+      "sector": "insurance",
+      "funding": 50,
+      "stage": "Series B",
+      "x": 22,
+      "y": 76,
+      "year": "2026",
+      "note": "AI agents that call insurers for clinics to check claims and coverage. Raised a $38.5M Series B led by N47 in December 2026, bringing total funding past $50M."
+    },
+    {
+      "name": "Roger Healthcare",
+      "sector": "ai-agents",
+      "funding": 30,
+      "stage": "Series A",
+      "x": 16,
+      "y": 80,
+      "year": "2026",
+      "note": "AI that writes up home health visits and fills in the paperwork, used by more than 350 agencies. Raised a $24.5M Series A led by M13, announced in December 2026, for $30M in total funding."
+    },
+    {
+      "name": "Blackbird Health",
+      "sector": "mental",
+      "funding": 55,
+      "stage": "Series B",
+      "x": 38,
+      "y": 64,
+      "year": "2026",
+      "note": "Pediatric mental health evaluations and care plans, in network with most major insurers. Raised a $32M Series B led by Questa Capital in December 2026."
     }
   ],
   "insights": {
@@ -503,7 +553,7 @@
     "2023": "2023 was a year of consolidation and flight to quality as the broader tech downturn compressed multiples and forced discipline. <strong>Hinge Health, Omada, and Tempus AI</strong> secured late-stage rounds signaling IPO readiness, while mental health and chronic disease management emerged as durable employer benefit categories. AI documentation began its quiet ascent, as Ambience and Commure both raised in 2023, planting the seeds for the ambient AI wave that would define 2025.",
     "2024": "2024 was the year ambient clinical AI crossed from pilot to production. <strong>Abridge, Ambience, and Suki</strong> collectively raised over $800M as health systems moved decisively to enterprise contracts. Care navigation saw its defining consolidation moment with Transcarent's $621M merger with Accolade. Payer AI also matured, with Anterior and Cohere Health closing meaningful rounds on demonstrated ROI rather than promise.",
     "2025": "2025 split in two. On the clinical side, <strong>Abridge</strong> raised $550 million as AI scribes went from pilots to standard equipment at big health systems. On the research side, <strong>Lila Sciences</strong> showed how much capital US investors will now put behind AI for drug discovery before any product reaches a patient.",
-    "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient. Since August, the agent story has moved from the front desk into the back office. Forus raised at a $3 billion valuation to clear insurance paperwork for specialty drugs, while smaller companies like <strong>Vitalize and Midstream Health</strong> sell AI that fixes hospital staffing and finance. Value-based care came back into favor too, as Thyme Care and Cityblock raised more than $240 million between them on the strength of profits and revenue growth.",
+    "2026": "So far 2026 belongs to AI agents, the software that does a task from start to finish instead of just suggesting what a person should do. In June, Assort Health and Trase raised more than $225 million between them to automate the phone calls and paperwork that bury hospital staff, and in July Bunkerhill Health raised money to let hospitals build agents of their own. The other big story is money pooling into companies with proof in hand. Rock Health counted $7.4 billion for US digital health in the first half, with rounds of $100 million or more taking 45% of it, and July's largest checks went to companies like <strong>Candid Health and Chai Discovery</strong> that can already point to paying customers. On the drug discovery side, investors are now pricing AI platforms like Chai in the billions before a single molecule reaches a patient. Since August, the agent story has moved from the front desk into the back office. Forus raised at a $3 billion valuation to clear insurance paperwork for specialty drugs, while smaller companies like <strong>Vitalize and Midstream Health</strong> sell AI that fixes hospital staffing and finance. Value-based care came back into favor too, as Thyme Care and Cityblock raised more than $240 million between them on the strength of profits and revenue growth. December added a twist, with AI agents starting to talk to each other. At SuperDial, about a fifth of successful claim status calls are now one company's bot talking to an insurer's bot, and Ellipsis Health raised $70 million to put an AI care manager on the phone with patients.",
     "all": "The money moved from apps that patients download to software that hospitals and insurers run on, and the companies raising most easily now can show a customer saving real money. The question I keep asking is which of today's AI agent companies still look like that once the easy pilots are behind them."
   },
   "annotations": [
